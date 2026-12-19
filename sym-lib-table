@@ -1,0 +1,8 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CHOTA_ALIM") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_ALIM.kicad_sym") (options "") (descr ""))
+	(lib (name "CHOTA_IHM") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_IHM.kicad_sym") (options "") (descr ""))
+	(lib (name "CHOTA_MCU") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_MCU.kicad_sym") (options "") (descr ""))
+	(lib (name "CHOTA_PASSIFS") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_PASSIFS.kicad_sym") (options "") (descr ""))
+	(lib (name "CHOTA_RADIO") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_RADIO.kicad_sym") (options "") (descr ""))
+)

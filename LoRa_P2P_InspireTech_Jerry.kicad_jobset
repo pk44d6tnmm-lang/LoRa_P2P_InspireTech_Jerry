@@ -1,0 +1,522 @@
+{
+  "jobs": [
+    {
+      "description": "01 - Verification ERC (schema)",
+      "id": "47f0be3d-4228-552c-abe5-a8fb0fc1fa72",
+      "settings": {
+        "description": "01 - Verification ERC (schema)",
+        "fail_on_error": false,
+        "format": "report",
+        "output_filename": "Verification/${PROJECTNAME}_ERC.rpt",
+        "severity": 48,
+        "units": "mm"
+      },
+      "type": "sch_erc"
+    },
+    {
+      "description": "02 - Verification DRC + parite schema/PCB",
+      "id": "8e539a3a-93cc-5d4d-8e9f-22dab8c3562f",
+      "settings": {
+        "description": "02 - Verification DRC + parite schema/PCB",
+        "fail_on_error": false,
+        "format": "report",
+        "output_filename": "Verification/${PROJECTNAME}_DRC.rpt",
+        "parity": true,
+        "refill_zones": true,
+        "report_all_track_errors": false,
+        "save_board": false,
+        "severity": 48,
+        "units": "mm"
+      },
+      "type": "pcb_drc"
+    },
+    {
+      "description": "03 - Schema complet PDF (liens hierarchiques, metadonnees)",
+      "id": "fb4e682d-1058-5e41-9207-962d68302798",
+      "settings": {
+        "black_and_white": false,
+        "color_theme": "",
+        "description": "03 - Schema complet PDF (liens hierarchiques, metadonnees)",
+        "drawing_sheet": "",
+        "format": "pdf",
+        "min_pen_width": 847,
+        "output_filename": "${PROJECTNAME}_SCH_Rev${REVISION}.pdf",
+        "page_size": "auto",
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "pdf_property_popups": true,
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "show_hop_over": false,
+        "use_background_color": false,
+        "variant_name": ""
+      },
+      "type": "sch_export_plot_pdf"
+    },
+    {
+      "description": "04 - Netliste KiCad",
+      "id": "727a5756-5973-5811-9bca-24a65e46b8d0",
+      "settings": {
+        "description": "04 - Netliste KiCad",
+        "format": "kicad",
+        "output_filename": "Netlist/${PROJECTNAME}_Rev${REVISION}.net",
+        "spice.save_all_currents": false,
+        "spice.save_all_dissipations": false,
+        "spice.save_all_events": false,
+        "spice.save_all_voltages": false
+      },
+      "type": "sch_export_netlist"
+    },
+    {
+      "description": "05 - Dossier de FABRICATION PDF unique (Board2Pdf) : fab. dessus/dessous, percage, points de test, cuivre L1/L2",
+      "id": "312f1fd9-c2fb-403a-b293-9102013fdfc8",
+      "settings": {
+        "command": "C:/PROGRA~1/KiCad/10.0/bin/python.exe -c exec(open(__import__('os').environ['KIPRJMOD']+'/Templates/Board2Pdf/run_board2pdf.py',encoding='utf-8').read()) Fabrication ${JOBSET_OUTPUT_WORK_PATH}/${PROJECTNAME}_Fabrication_Rev${REVISION}.pdf",
+        "description": "05 - Dossier de FABRICATION PDF unique (Board2Pdf) : fab. dessus/dessous, percage, points de test, cuivre L1/L2",
+        "ignore_exit_code": false,
+        "record_output": false
+      },
+      "type": "special_execute"
+    },
+    {
+      "description": "06 - Dossier d'ASSEMBLAGE PDF unique (Board2Pdf) : faces dessus et dessous",
+      "id": "4f15f56e-8f92-4fc9-a2a2-550fae82a5ed",
+      "settings": {
+        "command": "C:/PROGRA~1/KiCad/10.0/bin/python.exe -c exec(open(__import__('os').environ['KIPRJMOD']+'/Templates/Board2Pdf/run_board2pdf.py',encoding='utf-8').read()) Assembly ${JOBSET_OUTPUT_WORK_PATH}/${PROJECTNAME}_Assemblage_Rev${REVISION}.pdf",
+        "description": "06 - Dossier d'ASSEMBLAGE PDF unique (Board2Pdf) : faces dessus et dessous",
+        "ignore_exit_code": false,
+        "record_output": false
+      },
+      "type": "special_execute"
+    },
+    {
+      "description": "07 - Gerber X2 (2 couches InspireTech) + fichier job",
+      "id": "1af6bc33-4f5a-5d68-a13e-855da388b3a2",
+      "settings": {
+        "black_and_white": false,
+        "check_zones": true,
+        "create_gerber_job_file": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "07 - Gerber X2 (2 couches InspireTech) + fichier job",
+        "disable_aperture_macros": false,
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "hide_dnp_footprints_on_fab_layers": false,
+        "include_netlist_attributes": true,
+        "layers": [
+          "F.Cu",
+          "B.Cu",
+          "F.Paste",
+          "B.Paste",
+          "F.SilkS",
+          "B.SilkS",
+          "F.Mask",
+          "B.Mask",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "Gerbers",
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "precision": 6,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": true,
+        "use_drill_origin": false,
+        "use_protel_file_extension": true,
+        "use_x2_format": true
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "08 - Percage Excellon (PTH / NPTH separes) + plan + rapport",
+      "id": "339b3cb2-7f79-5d1b-860e-0842958f97e2",
+      "settings": {
+        "description": "08 - Percage Excellon (PTH / NPTH separes) + plan + rapport",
+        "drill_origin": "abs",
+        "excellon.combine_pth_npth": false,
+        "excellon.minimal_header": false,
+        "excellon.mirror_y": false,
+        "excellon.oval_drill_route": false,
+        "format": "excellon",
+        "generate_map": true,
+        "generate_report": true,
+        "generate_tenting": false,
+        "gerber_precision": 6,
+        "map_format": "pdf",
+        "output_dir": "Gerbers",
+        "report_filename": "${PROJECTNAME}-drill-report.txt",
+        "units": "mm",
+        "zero_format": "decimal"
+      },
+      "type": "pcb_export_drill"
+    },
+    {
+      "description": "09 - Nomenclature BOM stock InspireTech (CSV, groupee)",
+      "id": "3ca68718-749c-5de8-97c9-a33a0ee5a6a4",
+      "settings": {
+        "bom_format_preset_name": "",
+        "bom_preset_name": "",
+        "description": "09 - Nomenclature BOM stock InspireTech (CSV, groupee)",
+        "exclude_dnp": false,
+        "field_delimiter": ",",
+        "fields_group_by": [
+          "Value",
+          "Footprint",
+          "Référence_InspireTech",
+          "${DNP}"
+        ],
+        "fields_labels": [
+          "Repères",
+          "Valeur",
+          "Empreinte",
+          "Description",
+          "Référence InspireTech",
+          "Manufacturer_Part_Number",
+          "Prix unitaire TTC",
+          "Quantité",
+          "DNP"
+        ],
+        "fields_ordered": [
+          "Reference",
+          "Value",
+          "Footprint",
+          "Description",
+          "Référence_InspireTech",
+          "Manufacturer_Part_Number",
+          "Prix_TTC",
+          "${QUANTITY}",
+          "${DNP}"
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "output_filename": "${PROJECTNAME}_BOM_Rev${REVISION}.csv",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "sort_asc": true,
+        "sort_field": "Reference",
+        "string_delimiter": "\"",
+        "variant_names": []
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "10 - Fichier de placement (CSV, mm, deux faces)",
+      "id": "a6771a7a-cdef-56e5-bb12-8379b14cbdcc",
+      "settings": {
+        "description": "10 - Fichier de placement (CSV, mm, deux faces)",
+        "exclude_bom": true,
+        "exclude_dnp": true,
+        "exclude_footprints_with_th": false,
+        "format": "csv",
+        "gerber_board_edge": false,
+        "negate_bottom_x": false,
+        "output_filename": "${PROJECTNAME}_POS_Rev${REVISION}.csv",
+        "side": "both",
+        "single_file": true,
+        "smd_only": false,
+        "units": "mm",
+        "use_drill_place_file_origin": false,
+        "variant": ""
+      },
+      "type": "pcb_export_pos"
+    },
+    {
+      "description": "11 - Modele 3D STEP (carte + composants + boitier)",
+      "id": "33d9299b-4834-5805-bf88-76f25474e19e",
+      "settings": {
+        "board_only": false,
+        "board_outlines_chaining_epsilon": 0.01,
+        "cut_vias_in_body": false,
+        "description": "11 - Modele 3D STEP (carte + composants + boitier)",
+        "export_board_body": true,
+        "export_components": true,
+        "export_inner_copper": false,
+        "export_pads": false,
+        "export_silkscreen": false,
+        "export_soldermask": false,
+        "export_tracks": false,
+        "export_zones": false,
+        "fill_all_vias": false,
+        "format": "step",
+        "fuse_shapes": false,
+        "include_dnp": false,
+        "include_unspecified": true,
+        "occt_format": 0,
+        "optimize_step": true,
+        "output_filename": "${PROJECTNAME}_Rev${REVISION}.step",
+        "overwrite": true,
+        "subst_models": true,
+        "use_defined_origin": false,
+        "use_drill_origin": false,
+        "use_grid_origin": false,
+        "use_pcb_center_origin": true,
+        "user_origin.x": 0.0,
+        "user_origin.y": 0.0,
+        "vrml_model_dir": "",
+        "vrml_relative_paths": false
+      },
+      "type": "pcb_export_3d"
+    },
+    {
+      "description": "12 - Rendu 3D dessus",
+      "id": "1613cb74-1446-53c5-8eef-7b93de7b67a7",
+      "settings": {
+        "anti_alias": true,
+        "bg_style": "transparent",
+        "description": "12 - Rendu 3D dessus",
+        "floor": false,
+        "format": "png",
+        "height": 1600,
+        "light_bottom_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_camera_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_side_elevation": 60,
+        "light_side_intensity": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "light_top_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "output_filename": "${PROJECTNAME}_Rev${REVISION}_3D_dessus.png",
+        "pan_x": 0.0,
+        "pan_y": 0.0,
+        "pan_z": 0.0,
+        "perspective": true,
+        "pivot_x": 0.0,
+        "pivot_y": 0.0,
+        "pivot_z": 0.0,
+        "post_process": true,
+        "preset": "",
+        "procedural_textures": true,
+        "quality": "high",
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "side": "top",
+        "use_board_stackup_colors": true,
+        "width": 2400,
+        "zoom": 1.0
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "13 - Rendu 3D dessous",
+      "id": "fd6d13bb-3168-50c0-a65c-c2d30a9c8672",
+      "settings": {
+        "anti_alias": true,
+        "bg_style": "transparent",
+        "description": "13 - Rendu 3D dessous",
+        "floor": false,
+        "format": "png",
+        "height": 1600,
+        "light_bottom_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_camera_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_side_elevation": 60,
+        "light_side_intensity": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "light_top_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "output_filename": "${PROJECTNAME}_Rev${REVISION}_3D_dessous.png",
+        "pan_x": 0.0,
+        "pan_y": 0.0,
+        "pan_z": 0.0,
+        "perspective": true,
+        "pivot_x": 0.0,
+        "pivot_y": 0.0,
+        "pivot_z": 0.0,
+        "post_process": true,
+        "preset": "",
+        "procedural_textures": true,
+        "quality": "high",
+        "rotation_x": 0.0,
+        "rotation_y": 0.0,
+        "rotation_z": 0.0,
+        "side": "bottom",
+        "use_board_stackup_colors": true,
+        "width": 2400,
+        "zoom": 1.0
+      },
+      "type": "pcb_render"
+    },
+    {
+      "description": "14 - Rendu 3D perspective",
+      "id": "c6f60877-36a3-530c-8c92-6850acc7e713",
+      "settings": {
+        "anti_alias": true,
+        "bg_style": "transparent",
+        "description": "14 - Rendu 3D perspective",
+        "floor": false,
+        "format": "png",
+        "height": 1600,
+        "light_bottom_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_camera_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "light_side_elevation": 60,
+        "light_side_intensity": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "light_top_intensity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "output_filename": "${PROJECTNAME}_Rev${REVISION}_3D_iso.png",
+        "pan_x": 0.0,
+        "pan_y": 0.0,
+        "pan_z": 0.0,
+        "perspective": true,
+        "pivot_x": 0.0,
+        "pivot_y": 0.0,
+        "pivot_z": 0.0,
+        "post_process": true,
+        "preset": "",
+        "procedural_textures": true,
+        "quality": "high",
+        "rotation_x": -45.0,
+        "rotation_y": 0.0,
+        "rotation_z": 45.0,
+        "side": "top",
+        "use_board_stackup_colors": true,
+        "width": 2400,
+        "zoom": 0.9
+      },
+      "type": "pcb_render"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "01 - Dossier de documentation (verifications, schema, plans PCB)",
+      "id": "46dc98fd-cf34-573a-9179-82a37ef45672",
+      "only": [
+        "47f0be3d-4228-552c-abe5-a8fb0fc1fa72",
+        "8e539a3a-93cc-5d4d-8e9f-22dab8c3562f",
+        "fb4e682d-1058-5e41-9207-962d68302798",
+        "727a5756-5973-5811-9bca-24a65e46b8d0",
+        "312f1fd9-c2fb-403a-b293-9102013fdfc8",
+        "4f15f56e-8f92-4fc9-a2a2-550fae82a5ed"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/Documentation/Rev_${REVISION}"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "02 - Fabrication PCB (Gerber + percage)",
+      "id": "45f80b79-ad66-57dc-a98b-9b99523f94ed",
+      "only": [
+        "1af6bc33-4f5a-5d68-a13e-855da388b3a2",
+        "339b3cb2-7f79-5d1b-860e-0842958f97e2",
+        "312f1fd9-c2fb-403a-b293-9102013fdfc8"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/Manufacturing/Fabrication"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "03 - Archive a envoyer au fabricant PCB",
+      "id": "a74a7b8e-5818-5ee0-81cb-d3834b12b8fe",
+      "only": [
+        "1af6bc33-4f5a-5d68-a13e-855da388b3a2",
+        "339b3cb2-7f79-5d1b-860e-0842958f97e2",
+        "312f1fd9-c2fb-403a-b293-9102013fdfc8"
+      ],
+      "settings": {
+        "format": "zip",
+        "output_path": "${KIPRJMOD}/Manufacturing/Fabrication/${PROJECTNAME}_Rev${REVISION}_Gerbers.zip"
+      },
+      "type": "archive"
+    },
+    {
+      "description": "04 - Assemblage (BOM, placement, plans d'assemblage)",
+      "id": "085f772c-c976-5746-88dc-10a3d0a21dee",
+      "only": [
+        "3ca68718-749c-5de8-97c9-a33a0ee5a6a4",
+        "a6771a7a-cdef-56e5-bb12-8379b14cbdcc",
+        "4f15f56e-8f92-4fc9-a2a2-550fae82a5ed"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/Manufacturing/Assembly"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "05 - Mecanique (STEP)",
+      "id": "1cf1c4d6-391b-5ef7-8897-af7efb30b858",
+      "only": [
+        "33d9299b-4834-5805-bf88-76f25474e19e"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/STEP_BLENDER"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "06 - Rendus 3D",
+      "id": "d4f8a53a-45b8-51e2-833a-43d8554e4e73",
+      "only": [
+        "1613cb74-1446-53c5-8eef-7b93de7b67a7",
+        "fd6d13bb-3168-50c0-a65c-c2d30a9c8672",
+        "c6f60877-36a3-530c-8c92-6850acc7e713"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/Images"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "07 - Release complete (tous les livrables)",
+      "id": "edc5837a-05f9-5a9e-84ba-2a86515b1945",
+      "only": [],
+      "settings": {
+        "format": "zip",
+        "output_path": "${KIPRJMOD}/Release/${PROJECTNAME}_Rev${REVISION}_${CURRENT_DATE}.zip"
+      },
+      "type": "archive"
+    }
+  ]
+}

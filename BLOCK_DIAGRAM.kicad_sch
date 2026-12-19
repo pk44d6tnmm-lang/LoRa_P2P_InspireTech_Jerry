@@ -1,0 +1,1430 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6c88db80-9be0-46ef-92f4-2df1f6204370")
+	(paper "A3")
+	(title_block
+		(title "Architecture - Synoptique")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${PROJECT_NAME}")
+		(comment 2 "${VARIANT}")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 81.28 136.01) (xy 95.28 136.01) (xy 95.28 130.51)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "11a11538-6d11-4e68-87c1-9fceb0d05cb0")
+	)
+	(polyline
+		(pts
+			(xy 82 85.5) (xy 96 85.5) (xy 96 80)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "235fd3e9-fa7f-48e1-89c3-74796e96a9f3")
+	)
+	(polyline
+		(pts
+			(xy 194.4 171.56) (xy 196 172.28) (xy 194.4 173) (xy 194.4 171.56)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type color)
+			(color 200 0 200 1)
+		)
+		(uuid "2a8aa11d-e6ba-4f01-b1d4-656e67d4a2e6")
+	)
+	(rectangle
+		(start 21 68)
+		(end 88 177.8)
+		(stroke
+			(width 1.2)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "be999b40-755a-453b-8992-768527a6434d")
+	)
+	(rectangle
+		(start 196 76)
+		(end 258 184.15)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 26 179 18 1)
+		)
+		(fill
+			(type color)
+			(color 26 179 18 1)
+		)
+		(uuid "c197bae2-dc78-47fe-aec1-4c4e9fb4c1b7")
+	)
+	(polyline
+		(pts
+			(xy 104.14 130.81) (xy 104 158) (xy 104.14 172.72)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c49453f6-7c01-43d3-b2e1-06302462ddd0")
+	)
+	(polyline
+		(pts
+			(xy 82 111.5) (xy 96 111.5) (xy 96 106)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "eb26702b-d9c0-4466-ba9c-89ab35706162")
+	)
+	(text_box "+250mA"
+		(exclude_from_sim no)
+		(at 354.72 219.71 0)
+		(size 47 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "00daf4cc-f238-4c3a-8038-c40603aee4b2")
+	)
+	(text_box "RF"
+		(exclude_from_sim no)
+		(at 259 91 0)
+		(size 40 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 207 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "0299a69f-95a6-47b3-8e42-a0ef6f467706")
+	)
+	(text_box "BOOT / RESET\nboutons"
+		(exclude_from_sim no)
+		(at 300 122 0)
+		(size 52 12)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 153 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "0a4b5626-244f-47b0-910f-2b3b07cb0119")
+	)
+	(text_box "RF"
+		(exclude_from_sim no)
+		(at 236 90.5 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "0d7f58c5-a987-44c3-aad6-e78b93472b8e")
+	)
+	(text_box "SPI"
+		(exclude_from_sim no)
+		(at 149 151.5 0)
+		(size 47 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 243 240 160 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "12b985bd-c0f6-4632-8fa0-72712d6972fe")
+	)
+	(text_box "+3V3"
+		(exclude_from_sim no)
+		(at 88.87 123 0)
+		(size 14 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.225)
+				(bold yes)
+				(color 200 0 200 1)
+			)
+		)
+		(uuid "166a1477-9552-42c3-a812-7caa88a739c7")
+	)
+	(text_box "PROGRAMMATION\nconnecteur debug"
+		(exclude_from_sim no)
+		(at 300 105 0)
+		(size 52 12)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 153 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "172c0de8-e97c-40a7-8670-3a67a149d4f9")
+	)
+	(text_box "BOOT / EN"
+		(exclude_from_sim no)
+		(at 259 125 0)
+		(size 40 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "18ac6550-3edb-4218-8d5e-d801bc40a0e8")
+	)
+	(text_box "GPIO"
+		(exclude_from_sim no)
+		(at 198 91 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "1fd39e0f-3a9d-487e-81dd-ec8430beabb7")
+	)
+	(text_box "MICROCONTRÔLEUR"
+		(exclude_from_sim no)
+		(at 196 76 0)
+		(size 62 8)
+		(margins 1 1 1 1)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "22144518-c9c3-4fa4-8817-10422d5edaf7")
+	)
+	(text_box "Page x"
+		(exclude_from_sim no)
+		(at 196 71 0)
+		(size 20 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2229dade-508e-4eba-87e7-f5108a9ae1f0")
+	)
+	(text_box "Page x"
+		(exclude_from_sim no)
+		(at 21 63 0)
+		(size 20 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2451495f-c4be-4011-be39-3f8ed2953771")
+	)
+	(text_box "à définir"
+		(exclude_from_sim no)
+		(at 354.72 224.91 0)
+		(size 47 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "245d007b-2c6c-4a74-9941-06883839caf7")
+	)
+	(text_box "Page x"
+		(exclude_from_sim no)
+		(at 300 71 0)
+		(size 20 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "26b036f8-96c0-4d30-8c3f-a488020fd5bb")
+	)
+	(text_box "CAPTEUR I2C\nJxxx"
+		(exclude_from_sim no)
+		(at 108 108 0)
+		(size 40 13)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 74 155 203 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "2a06302f-1100-4e62-a6ae-29f98e44a43c")
+	)
+	(text_box "à définir"
+		(exclude_from_sim no)
+		(at 354.72 235.31 0)
+		(size 47 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2a42a5c7-df55-48da-9e3c-2f25aa46c7b4")
+	)
+	(text_box "Spécifications cibles :"
+		(exclude_from_sim no)
+		(at 297.72 206.51 0)
+		(size 100 6)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2c71760d-b997-458c-a990-6368c0fe42f2")
+	)
+	(text_box "I2C"
+		(exclude_from_sim no)
+		(at 198 111 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "3d82c64e-2662-4092-b87d-2a80b9b892c1")
+	)
+	(text_box "Page x"
+		(exclude_from_sim no)
+		(at 108 71 0)
+		(size 20 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "3ecfcf0b-37cd-450c-8d13-19b19dddf1a0")
+	)
+	(text_box "SPI"
+		(exclude_from_sim no)
+		(at 198 151 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 204 200 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "42d6f7da-fd05-4ef7-9e7b-7748d44a8741")
+	)
+	(text_box "UART"
+		(exclude_from_sim no)
+		(at 198 131 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "43ac6376-9097-45f3-ab40-b0506636a045")
+	)
+	(text_box "+VIN"
+		(exclude_from_sim no)
+		(at 90 74.5 0)
+		(size 14 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.225)
+				(bold yes)
+				(color 252 134 0 1)
+			)
+		)
+		(uuid "4bde4f1d-6037-4487-a186-dd28c01951c1")
+	)
+	(text_box "DIO"
+		(exclude_from_sim no)
+		(at 259 108 0)
+		(size 40 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 207 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "4cb6f82b-1dac-452d-a96a-aa051092648e")
+	)
+	(text_box "SWIM"
+		(exclude_from_sim no)
+		(at 236 107.5 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "52da9a8e-0394-48f0-add3-b5d1cff348cb")
+	)
+	(text_box "GPIO"
+		(exclude_from_sim no)
+		(at 236 124.5 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "5653676f-a76d-418b-98bf-f19c2a783afa")
+	)
+	(text_box "+5V"
+		(exclude_from_sim no)
+		(at 354.72 214.51 0)
+		(size 47 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "6c6b5f7b-3d48-4fd0-9d28-bb6567ae0191")
+	)
+	(text_box "+3V3 (alimentation MCU)"
+		(exclude_from_sim no)
+		(at 104.58 173.6 0)
+		(size 91 4.2)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 200 0 200 1)
+			)
+		)
+		(uuid "6cdae419-328c-49f0-937a-8044c98b6e07")
+	)
+	(text_box "SOURCE D'ÉNERGIE\nconnecteur Type C\n"
+		(exclude_from_sim no)
+		(at 30 78 0)
+		(size 52 15)
+		(margins 1 1 1 1)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 200 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "75432380-7f13-48ef-922c-05340cb79c27")
+	)
+	(text_box "LED ÉTAT"
+		(exclude_from_sim no)
+		(at 300 139 0)
+		(size 52 12)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 153 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "79af4af0-1162-4efa-9fab-135d7cdb74ae")
+	)
+	(text_box "RÉGULATION\nLDO\n"
+		(exclude_from_sim no)
+		(at 29.28 128.51 0)
+		(size 52 15)
+		(margins 1 1 1 1)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 200 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "7c470909-6aee-470d-ae68-09e7b8a38fd9")
+	)
+	(text_box "Tension d'entree"
+		(exclude_from_sim no)
+		(at 299.72 214.51 0)
+		(size 55 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "80ae4d4f-d10b-43a1-98a3-2390d2fea42e")
+	)
+	(text_box "GPIOx"
+		(exclude_from_sim no)
+		(at 259 142 0)
+		(size 40 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "83809fd1-01bd-49a1-bec4-4e5d38c7684a")
+	)
+	(text_box "CAPTEURS / ENTRÉES"
+		(exclude_from_sim no)
+		(at 108 76 0)
+		(size 40 10.8422)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 74 155 203 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "8c9c2c59-8352-4609-bd39-8abcf758a0b6")
+	)
+	(text_box "GPIO"
+		(exclude_from_sim no)
+		(at 236 141.5 0)
+		(size 20 7)
+		(margins 0.4 0.4 0.4 0.4)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 202 196 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "90772ae2-1aa8-4d37-92e6-d49374083bc8")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 110 13 0)
+		(size 200 12.7)
+		(margins 2 2 2 2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 6 6)
+				(thickness 0.9)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "93fec926-9077-4858-8b4a-17ca06c87a41")
+	)
+	(text_box "PROTECTION\ninversion / Fusible / ESD"
+		(exclude_from_sim no)
+		(at 30 104 0)
+		(size 52 15)
+		(margins 1 1 1 1)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 200 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "9d2ad250-0637-48e1-bd27-c63c4fa504cc")
+	)
+	(text_box "CAPTEUR/SERIAL MONITOR UART\nJxxx"
+		(exclude_from_sim no)
+		(at 108 128 0)
+		(size 40 13)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 74 155 203 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "9feb7f29-31cb-4827-8162-a95939d6db2e")
+	)
+	(text_box "TX / RX"
+		(exclude_from_sim no)
+		(at 149 131.5 0)
+		(size 47 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 243 240 160 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "a5c8faca-8f21-4260-b692-c1a76529e018")
+	)
+	(text_box "RADIO\nantenne"
+		(exclude_from_sim no)
+		(at 300 88 0)
+		(size 52 12)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 153 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "a692da69-41fb-4fc1-9f5b-b9e2dcf8b23b")
+	)
+	(text_box "GPIOx"
+		(exclude_from_sim no)
+		(at 149 91.5 0)
+		(size 47 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 243 240 160 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "c069648e-6110-4719-91b2-9222ba51386c")
+	)
+	(text_box "+VIN_P"
+		(exclude_from_sim no)
+		(at 90 100.5 0)
+		(size 14 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.225)
+				(bold yes)
+				(color 252 134 0 1)
+			)
+		)
+		(uuid "c8978dd5-04ae-4ce8-b5d6-f2509d7d7299")
+	)
+	(text_box "Courant veille"
+		(exclude_from_sim no)
+		(at 299.72 224.91 0)
+		(size 55 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "c8fcdcc6-0de0-49d2-b986-6370f1d86490")
+	)
+	(text_box "SDA / SCL"
+		(exclude_from_sim no)
+		(at 149 111.5 0)
+		(size 47 6)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 243 240 160 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "d48a2a5f-8234-49ca-88d8-655fccf226b0")
+	)
+	(text_box "Courant crete"
+		(exclude_from_sim no)
+		(at 299.72 230.11 0)
+		(size 55 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "dda7d2e3-f68e-4e5d-8b83-1b79e845b7c9")
+	)
+	(text_box "CONNECTIVITÉ"
+		(exclude_from_sim no)
+		(at 300 76 0)
+		(size 52 7.62)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 255 153 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "ddca5726-ef4b-4e43-a045-b6efc6f80471")
+	)
+	(text_box "BOUTON UTILISATEUR"
+		(exclude_from_sim no)
+		(at 108 88 0)
+		(size 40 13)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 74 155 203 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "e3ba5227-6204-4892-bb5d-358cdbed2cfb")
+	)
+	(text_box "Autonomie"
+		(exclude_from_sim no)
+		(at 299.72 235.31 0)
+		(size 55 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "e5e6e036-d0e5-45d1-9ce2-fbe5d63fe391")
+	)
+	(text_box "à définir"
+		(exclude_from_sim no)
+		(at 354.72 230.11 0)
+		(size 47 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "e8e250f9-145b-4b23-9531-b85ff8723ac1")
+	)
+	(text_box "Module LoRa"
+		(exclude_from_sim no)
+		(at 108 148 0)
+		(size 40 13)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 74 155 203 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "ee82cbbf-c63d-4d13-9f50-4b596e1478ac")
+	)
+	(text_box "Courant moyen"
+		(exclude_from_sim no)
+		(at 299.72 219.71 0)
+		(size 55 5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "f78f07a8-2f5a-4de5-b792-ecc75d1585c8")
+	)
+	(polyline
+		(pts
+			(xy 26.67 85.5) (xy 26.67 160.02)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "28979a5f-dcb1-4de8-9630-2e8c806d894a")
+	)
+	(polyline
+		(pts
+			(xy 92 106) (xy 100 106)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(uuid "3b4a3412-6e9b-49d1-8a4e-e5edf23d8ae1")
+	)
+	(polyline
+		(pts
+			(xy 23 160.02) (xy 30.67 160.02)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "593d0ec5-7d91-4e92-93b8-69aa87d3a4e4")
+	)
+	(polyline
+		(pts
+			(xy 27 136.01) (xy 29.28 136.01)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "5d221e19-9539-488f-8408-423610f5a408")
+	)
+	(polyline
+		(pts
+			(xy 92 80) (xy 100 80)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(uuid "6319972e-eccb-4d49-9364-4ccae9dc1d88")
+	)
+	(polyline
+		(pts
+			(xy 24.17 161.52) (xy 29.17 161.52)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "6a4e32ed-1a7c-46aa-9b46-f7df2a2cf8ae")
+	)
+	(polyline
+		(pts
+			(xy 91.44 130.81) (xy 104.14 130.81)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "8e095d65-47f5-478e-891b-31865d36261f")
+	)
+	(polyline
+		(pts
+			(xy 27 85.5) (xy 30 85.5)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "a89b930e-ff17-4080-84d9-8807cc83362d")
+	)
+	(polyline
+		(pts
+			(xy 297.72 241.51) (xy 401.72 241.51)
+		)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "aa936e97-29e8-46ca-9a7a-e685137fdb76")
+	)
+	(polyline
+		(pts
+			(xy 25.67 163.02) (xy 27.67 163.02)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "db750e0c-427a-418c-8327-f90e9f7c29a3")
+	)
+	(polyline
+		(pts
+			(xy 104.14 172.72) (xy 194.31 172.72)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "e20ab589-a655-4d40-801f-8de4b365a2bb")
+	)
+	(polyline
+		(pts
+			(xy 297.72 213.51) (xy 401.72 213.51)
+		)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "e786b11d-f51c-4caf-80d8-183572701a7c")
+	)
+	(polyline
+		(pts
+			(xy 27 111.5) (xy 30 111.5)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "ed3f06cc-6508-4d03-98b4-ca18cbef6be7")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

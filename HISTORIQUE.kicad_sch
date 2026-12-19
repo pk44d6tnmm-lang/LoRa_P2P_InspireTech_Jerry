@@ -1,0 +1,1012 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d8cf09c3-139d-468a-8a2d-a8ec5aba574d")
+	(paper "A3")
+	(title_block
+		(title "Historique des révisions")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${PROJECT_NAME}")
+		(comment 2 "${VARIANT}")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 20 42)
+		(end 400 49)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 90 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 90 1)
+		)
+		(uuid "049162c7-75e7-4a32-ac3f-c4a4964ea25d")
+	)
+	(rectangle
+		(start 20 121)
+		(end 400 130)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 244 246 252 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(uuid "41254720-201f-41bd-806c-752d38948246")
+	)
+	(rectangle
+		(start 20 67)
+		(end 400 76)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 244 246 252 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(uuid "55766900-863e-4f36-bda3-63b0d88ca4aa")
+	)
+	(rectangle
+		(start 20 49)
+		(end 400 58)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 214 240 214 1)
+		)
+		(fill
+			(type color)
+			(color 214 240 214 1)
+		)
+		(uuid "66e30582-f1fc-47d7-a874-ada986e566c1")
+	)
+	(rectangle
+		(start 20 157)
+		(end 400 166)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 244 246 252 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(uuid "6eddbed4-f3fc-4a63-8406-cd3e2a780fbc")
+	)
+	(rectangle
+		(start 20 38.2)
+		(end 400 39)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 255 200 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 200 0 1)
+		)
+		(uuid "75399aab-d6ac-4d32-aaaa-8aa0477d3fad")
+	)
+	(rectangle
+		(start 20 103)
+		(end 400 112)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 244 246 252 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(uuid "787e039f-3505-46e6-ba6f-b15b88851a25")
+	)
+	(rectangle
+		(start 20 139)
+		(end 400 148)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 244 246 252 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(uuid "9ff62c7b-764f-4615-9bb5-e2d37d75ee5a")
+	)
+	(rectangle
+		(start 20 85)
+		(end 400 94)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 244 246 252 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(uuid "b194acdf-1beb-48e0-99b5-633dc92cacb4")
+	)
+	(rectangle
+		(start 20 42)
+		(end 400 175)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ba752c2c-544f-4bcf-823e-3f11b6af16e6")
+	)
+	(text_box "XX"
+		(exclude_from_sim no)
+		(at 62 49 0)
+		(size 18 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(color 60 60 60 1)
+			)
+		)
+		(uuid "07567fef-5406-47f1-bb5a-01ecc41d0805")
+	)
+	(text_box "E"
+		(exclude_from_sim no)
+		(at 20 85 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "07a8b1aa-f8c4-442f-9904-52e3ce2a8dde")
+	)
+	(text_box "Révision courante  ${REVISION}   |   ${RELEASE_DATE}   |   ${VARIANT}"
+		(exclude_from_sim no)
+		(at 290 30 0)
+		(size 110 7)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type color)
+			(color 0 0 90 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "07e82886-b1eb-45f0-a58d-b7d36c7683b5")
+	)
+	(text_box "HISTORIQUE DES RÉVISIONS  -  ${BOARD_NAME}"
+		(exclude_from_sim no)
+		(at 20 30 0)
+		(size 250 7)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 0 0 90 1)
+			)
+			(justify left)
+		)
+		(uuid "09bcf61f-ee67-42b3-8b47-ffaf4d0376d0")
+	)
+	(text_box "B"
+		(exclude_from_sim no)
+		(at 20 58 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "0a00503d-5191-4bb5-a0f7-4af922590d65")
+	)
+	(text_box "Description"
+		(exclude_from_sim no)
+		(at 80 42 0)
+		(size 266 7)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "182dd954-d235-4bdf-b649-14044fe103f2")
+	)
+	(text_box "K"
+		(exclude_from_sim no)
+		(at 20 139 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "23698179-6727-4739-958f-61184a1fdd40")
+	)
+	(text_box "1.  Chaque modification du schéma ou du PCB ajoute une ligne : lettre suivante, date, auteur, description, pages touchées.\n2.  Mettre à jour REVISION et RELEASE_DATE (Fichier > Paramètres du projet > Variables de texte) : cartouches et page de garde suivent.\n3.  Relancer le jobset : nouveau dossier Documentation/Rev_<REV> et nouvelle archive Release, les révisions précédentes restent intactes.\n4.  BOM : toute nouvelle référence est d'abord cherchée dans le stock InspireTech (Notion) ; sinon Référence_InspireTech = NC."
+		(exclude_from_sim no)
+		(at 20 190 0)
+		(size 190 14.642)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 250 250 238 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "26cfdf99-d083-44c7-b082-2ee02c4af718")
+	)
+	(text_box "M"
+		(exclude_from_sim no)
+		(at 20 157 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "2d4c52a9-afa5-4017-90a8-69f1ff144387")
+	)
+	(text_box "C"
+		(exclude_from_sim no)
+		(at 20 67 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "32c28249-0f80-4764-9c41-e264397d0813")
+	)
+	(text_box "L"
+		(exclude_from_sim no)
+		(at 20 148 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "3ac467f0-df16-449c-b5a1-135517237a5a")
+	)
+	(text_box "J"
+		(exclude_from_sim no)
+		(at 20 130 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "3c15467d-8b0e-4a63-b260-7694e072fafc")
+	)
+	(text_box "F"
+		(exclude_from_sim no)
+		(at 20 94 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "3e823ce5-646b-4fa6-965c-602f81965a94")
+	)
+	(text_box "JJ.MM.AAAA"
+		(exclude_from_sim no)
+		(at 36 49 0)
+		(size 26 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(color 60 60 60 1)
+			)
+		)
+		(uuid "400fa8b3-2e80-4fd9-83e3-2be859d452a1")
+	)
+	(text_box "N"
+		(exclude_from_sim no)
+		(at 20 166 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "4cacf7d1-b343-4caf-b39c-2d1878142d6f")
+	)
+	(text_box "Rév."
+		(exclude_from_sim no)
+		(at 20 42 0)
+		(size 16 7)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "4f711af9-4d21-44fd-b5c4-e23ca047af14")
+	)
+	(text_box "Création du projet à partir du template InspireTech 2 couches : page de garde, architecture, schéma principal, historique, jobset."
+		(exclude_from_sim no)
+		(at 80 49 0)
+		(size 266 9)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "5260cbe8-eb21-4e5b-9c61-54d59dc5341e")
+	)
+	(text_box "I"
+		(exclude_from_sim no)
+		(at 20 121 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "5b9432b5-a46b-4cf4-b3e5-cd6fb7141c2b")
+	)
+	(text_box "Pages"
+		(exclude_from_sim no)
+		(at 346 42 0)
+		(size 54 7)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "7c6cfada-419b-4c37-be57-23cf88271c70")
+	)
+	(text_box "Toutes"
+		(exclude_from_sim no)
+		(at 346 49 0)
+		(size 54 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(color 60 60 60 1)
+			)
+		)
+		(uuid "95e2f346-c234-4f93-81b6-edc618c98274")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 110 13 0)
+		(size 200 12.7)
+		(margins 2 2 2 2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 6 6)
+				(thickness 0.9)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "a4aee7d5-e485-4564-8276-615d87240f5f")
+	)
+	(text_box "G"
+		(exclude_from_sim no)
+		(at 20 103 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "a7254b05-0a9c-4a6c-9e55-c93b165d7400")
+	)
+	(text_box "A"
+		(exclude_from_sim no)
+		(at 20 49 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 53 123 38 1)
+			)
+		)
+		(uuid "b23d6efb-621b-4dc8-a85b-533ebb797cd7")
+	)
+	(text_box "RÈGLES DE RÉVISION"
+		(exclude_from_sim no)
+		(at 20 183 0)
+		(size 190 6)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 0 0 90 1)
+			)
+			(justify left)
+		)
+		(uuid "c3d0bee6-c7ac-415f-b9b8-142b899bc3bb")
+	)
+	(text_box "Date"
+		(exclude_from_sim no)
+		(at 36 42 0)
+		(size 26 7)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "c808b66b-a0e3-4cad-b7d1-6fb4b1d9568f")
+	)
+	(text_box "H"
+		(exclude_from_sim no)
+		(at 20 112 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "caea565f-87c0-4b3d-8426-b85d82dab68e")
+	)
+	(text_box "D"
+		(exclude_from_sim no)
+		(at 20 76 0)
+		(size 16 9)
+		(margins 0.5 0.5 0.5 0.5)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+		)
+		(uuid "d6bf76c3-2ca6-4c28-8b5d-e05380f77167")
+	)
+	(text_box "LÉGENDE\nLigne verte : révision courante.\nPages : numéros de la documentation schématique (1 garde, 2 architecture, 3 schéma principal, puis les feuilles de conception, historique en dernière page)."
+		(exclude_from_sim no)
+		(at 220 190 0)
+		(size 170 11.718)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 0 0 90 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7 1.7)
+				(color 0 0 90 1)
+			)
+			(justify left top)
+		)
+		(uuid "e3df0ded-676e-4b46-abdb-08587da81797")
+	)
+	(text_box "Auteur"
+		(exclude_from_sim no)
+		(at 62 42 0)
+		(size 18 7)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "e92e92cd-7ee2-4a50-88e3-17229fd91ea7")
+	)
+	(polyline
+		(pts
+			(xy 20 166) (xy 400 166)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "161a2936-74c8-4606-b8c3-b0e7d694c655")
+	)
+	(polyline
+		(pts
+			(xy 20 67) (xy 400 67)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "1f52a031-ab9e-44c4-bb90-37c87f43e797")
+	)
+	(polyline
+		(pts
+			(xy 20 85) (xy 400 85)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "3f99e9ce-08c4-47c1-b39d-caf51de7c27b")
+	)
+	(polyline
+		(pts
+			(xy 20 58) (xy 400 58)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "4da01db1-00c9-4a0e-bfcb-2641141561ff")
+	)
+	(polyline
+		(pts
+			(xy 20 130) (xy 400 130)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "60a4d700-060d-4714-816f-24519a8cf5ac")
+	)
+	(polyline
+		(pts
+			(xy 20 103) (xy 400 103)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "663b4997-9639-46b8-b9eb-9a1649feaac5")
+	)
+	(polyline
+		(pts
+			(xy 80 49) (xy 80 175)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "6ad5312a-59d2-4d9d-9e33-f92064b2feb4")
+	)
+	(polyline
+		(pts
+			(xy 62 49) (xy 62 175)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "739e15aa-7311-4c36-ae86-a311971adda7")
+	)
+	(polyline
+		(pts
+			(xy 20 76) (xy 400 76)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "793015cb-143d-4a63-9336-2d65bebe5f19")
+	)
+	(polyline
+		(pts
+			(xy 20 112) (xy 400 112)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "82b78ed2-7912-419d-a1aa-5f62c4135fd9")
+	)
+	(polyline
+		(pts
+			(xy 36 49) (xy 36 175)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "b2ce027e-a6e2-4e6a-8c61-0d8785d3b91c")
+	)
+	(polyline
+		(pts
+			(xy 20 157) (xy 400 157)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "c307fa6d-b358-43b2-b291-fa8b615c1919")
+	)
+	(polyline
+		(pts
+			(xy 20 139) (xy 400 139)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "c7f0ee06-543b-449d-a820-339170235b17")
+	)
+	(polyline
+		(pts
+			(xy 20 121) (xy 400 121)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "db79d2a3-eeed-42c8-98e2-0bc5028e4fcb")
+	)
+	(polyline
+		(pts
+			(xy 346 49) (xy 346 175)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "e089abe9-d8a7-4141-83d9-3b1ec477a4af")
+	)
+	(polyline
+		(pts
+			(xy 20 94) (xy 400 94)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "ea539597-1a2a-4179-bdfc-a7210a7e1db9")
+	)
+	(polyline
+		(pts
+			(xy 20 148) (xy 400 148)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 180 180 1)
+		)
+		(uuid "fda52c3c-d057-44c0-bc27-64a3e10787e9")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

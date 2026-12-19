@@ -1,0 +1,1675 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5b4a163b-d52d-4f74-a57c-99bf1c6b36bd")
+	(paper "A3")
+	(title_block
+		(title "Schéma principal")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${PROJECT_NAME}")
+		(comment 2 "${VARIANT}")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 309.88 151.4)
+		(end 406.4 176.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "09aa7273-4fe1-44bc-ae26-0e8ceb75429e")
+	)
+	(rectangle
+		(start 309.88 151.4)
+		(end 406.4 156.48)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 230 233 250 1)
+		)
+		(uuid "16c68441-332a-452f-8395-a7d289bebf7f")
+	)
+	(rectangle
+		(start 15.24 142.24)
+		(end 111.76 207.01)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 20 40 90 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2758b4cf-466f-4ba7-a819-225283ae615c")
+	)
+	(rectangle
+		(start 309.88 64.98)
+		(end 406.4 70.06)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 230 233 250 1)
+		)
+		(uuid "61c08e79-fbbb-4782-acc3-ff21673df068")
+	)
+	(rectangle
+		(start 309.88 113.27)
+		(end 406.4 138.67)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cf72f67c-6df4-4fe0-9ba5-807dcf2d5398")
+	)
+	(rectangle
+		(start 309.88 64.98)
+		(end 406.4 100.54)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e1bcfe37-81db-4d47-9634-e4b5a74bcf69")
+	)
+	(rectangle
+		(start 309.88 113.27)
+		(end 406.4 118.35)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 230 233 250 1)
+		)
+		(uuid "ffd03646-514a-4203-a040-3fb5a8799415")
+	)
+	(text "Default"
+		(exclude_from_sim no)
+		(at 310.88 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "05a8372c-c6da-4f04-99ce-8e86fc9cbde5")
+	)
+	(text "I max"
+		(exclude_from_sim no)
+		(at 366.76 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "08475b90-a07d-4b13-9a3e-93f200cbd276")
+	)
+	(text "DESIGN NOTES (copier / coller)"
+		(exclude_from_sim no)
+		(at 15.24 244.63 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "08adc403-c06e-4d39-bce1-ce8e4f852709")
+	)
+	(text "Voltage"
+		(exclude_from_sim no)
+		(at 348.98 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "0ab4ac43-26a7-4706-8a41-77f6839adab1")
+	)
+	(text "POINTS DE TEST"
+		(exclude_from_sim no)
+		(at 17.78 146.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 20 40 90 1)
+			)
+			(justify left)
+		)
+		(uuid "0c7004ae-3a68-45d1-a665-951f38a7c8ba")
+	)
+	(text "all others"
+		(exclude_from_sim no)
+		(at 385.81 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "0eb5629b-b046-4bd7-8936-3dc1df4e47bf")
+	)
+	(text "Délai long / critique"
+		(exclude_from_sim no)
+		(at 310.88 92.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "11312dd6-4fa4-4e54-acbe-175a486667a0")
+	)
+	(text "Source : base Notion « Electronic Components », JJ.MM.AAAA. Détail par composant : BOM du jobset."
+		(exclude_from_sim no)
+		(at 309.88 103.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "15434ee7-7e3f-425f-a2bf-e9857fb8b335")
+	)
+	(text "Metadata: File → Schematic Setup → Project → Text Variables"
+		(exclude_from_sim no)
+		(at 309.88 47.45 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 90 90 90 1)
+			)
+			(justify left)
+		)
+		(uuid "1787617c-1693-46f3-be62-657406f006dd")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 310.88 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "182da8c6-47aa-4905-9467-d312d0c4bbd3")
+	)
+	(text "Input"
+		(exclude_from_sim no)
+		(at 379.46 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "18520533-916d-401e-ae7f-15068810b540")
+	)
+	(text "0.25 mm"
+		(exclude_from_sim no)
+		(at 328.66 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "18bc9359-d1f0-4198-8ba5-f0d1b445f221")
+	)
+	(text "Composants montés"
+		(exclude_from_sim no)
+		(at 310.88 72.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "1b6aac39-2e08-4ceb-aa82-21f1131d6734")
+	)
+	(text "- composants, - articles (- %)"
+		(exclude_from_sim no)
+		(at 346.44 77.68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "1b9f854b-0225-4937-9432-baf48f330820")
+	)
+	(text "- (hors DNP), - articles"
+		(exclude_from_sim no)
+		(at 346.44 72.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "219434ff-c152-4db9-973c-5a2a2646adbe")
+	)
+	(text "POWER RAILS"
+		(exclude_from_sim no)
+		(at 309.88 111.27 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "23c8a85c-dd61-4fdd-bf45-b579dce2f0d1")
+	)
+	(text "*GND*"
+		(exclude_from_sim no)
+		(at 385.81 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "24e1964b-a473-4292-bf09-b1901cebb436")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 343.9 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "2537cc7d-d649-49c6-8169-423c73af7171")
+	)
+	(text "+VIN"
+		(exclude_from_sim no)
+		(at 310.88 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "27aeb560-3cd5-49a2-8df1-509d1ad0299b")
+	)
+	(text "Valeur"
+		(exclude_from_sim no)
+		(at 346.44 67.52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(thickness 0.28)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2fa70e1a-78d0-4ad1-8d32-404565a8cfb8")
+	)
+	(text "0 V"
+		(exclude_from_sim no)
+		(at 348.98 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "3020574b-6673-4d6b-b984-db68c46182b6")
+	)
+	(text "0.70 / 0.30 mm"
+		(exclude_from_sim no)
+		(at 360.41 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "3550b024-73e8-4987-9b05-029c62993857")
+	)
+	(text "Rails : TP1 à TPn   ·   Démarrage / reset   ·   Bus de communication"
+		(exclude_from_sim no)
+		(at 17.78 153.04 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "357dc060-e8f6-427f-8c97-c2312f712bfa")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 346.44 92.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "41f08fa6-25c6-46fb-9214-c8e1ce35374a")
+	)
+	(text "Hors stock, à acheter"
+		(exclude_from_sim no)
+		(at 310.88 87.84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "46ae0782-3ec7-416c-a8c0-59fc94e19f5a")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 343.9 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "48f5eb5c-ccb1-40ac-8188-0a8fc0e4a82e")
+	)
+	(text "0.50 mm"
+		(exclude_from_sim no)
+		(at 328.66 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "4a956998-7131-46a1-8073-df57926b84ce")
+	)
+	(text "0.60 / 0.20 mm"
+		(exclude_from_sim no)
+		(at 360.41 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "4f2419a2-808a-4c69-a2ff-7ab605822f15")
+	)
+	(text "CHECKED - No mistakes expected. Contact the engineer if you find any."
+		(exclude_from_sim no)
+		(at 309.88 35.65 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "5142ba21-5e62-4317-a61c-646d8421e338")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 323.58 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "6725bce1-f342-4884-a14e-4654f686c014")
+	)
+	(text "+3V3"
+		(exclude_from_sim no)
+		(at 310.88 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "684bd390-154f-4f98-9371-5a54f7a500f4")
+	)
+	(text "U? (LDO/DC-DC)"
+		(exclude_from_sim no)
+		(at 323.58 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "69150c51-62a6-4abb-9a50-b70de62f638d")
+	)
+	(text "PRELIMINARY - Close to final schematic."
+		(exclude_from_sim no)
+		(at 309.88 32.35 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "6e54b089-04a3-493a-8710-c04800bef753")
+	)
+	(text "BOM - STOCK INSPIRETECH"
+		(exclude_from_sim no)
+		(at 309.88 62.98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left)
+		)
+		(uuid "6e5c2394-d6d0-4e2d-8168-8c8675d13f5f")
+	)
+	(text "Track"
+		(exclude_from_sim no)
+		(at 328.66 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "7775dd6d-7381-4654-9e9b-4e1923baa00f")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 310.88 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "7821ad9e-0f08-4750-a86b-4d4b5f87d2bd")
+	)
+	(text "0.40 mm"
+		(exclude_from_sim no)
+		(at 328.66 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "7959ed2f-c1fa-454f-949b-99895a4b6475")
+	)
+	(text "?? mA"
+		(exclude_from_sim no)
+		(at 366.76 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "7a025c80-df42-4d96-8f08-0855610c7985")
+	)
+	(text "InspireTech"
+		(exclude_from_sim no)
+		(at 385.81 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "87b24d99-567a-4496-a273-9d55624f6286")
+	)
+	(text "Connector J?"
+		(exclude_from_sim no)
+		(at 323.58 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "8dc696ba-b06b-4a6d-bb9e-d81426a50f01")
+	)
+	(text "Reference"
+		(exclude_from_sim no)
+		(at 379.46 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "902b33dc-7e5f-4691-9cad-8a9cb83cff72")
+	)
+	(text "Indicateur"
+		(exclude_from_sim no)
+		(at 310.88 67.52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(thickness 0.28)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "92c3db0d-de56-47c8-8731-0189696898bb")
+	)
+	(text "+??V"
+		(exclude_from_sim no)
+		(at 310.88 131.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "93b0504c-913a-447d-b59b-5447437b4440")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 346.44 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "94e655ad-f050-4645-93b6-83fcfd7cb536")
+	)
+	(text "Not fitted components (DNP) are marked as"
+		(exclude_from_sim no)
+		(at 309.88 43.45 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9734ac33-4440-4016-b290-d04c743c22dc")
+	)
+	(text "3.3 V ±5%"
+		(exclude_from_sim no)
+		(at 348.98 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "a015b08f-3773-48f3-96a4-e093f5c741d3")
+	)
+	(text "Rail"
+		(exclude_from_sim no)
+		(at 310.88 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a43a9f88-ef08-4b22-a674-a7bbdd3281e8")
+	)
+	(text "Net class"
+		(exclude_from_sim no)
+		(at 310.88 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a7dc4eac-08ab-4c11-864c-b5b8b9ee97d0")
+	)
+	(text "DRAFT - Very early stage of schematic, ignore details."
+		(exclude_from_sim no)
+		(at 309.88 29.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "ab4e29cf-ac93-4449-b873-03428ac96a61")
+	)
+	(text "PCB FABRICATION - INSPIRETECH"
+		(exclude_from_sim no)
+		(at 309.88 195.03 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "af4ac7df-591c-4eab-aea4-86c5df4f8444")
+	)
+	(text "${VARIANT} ${RELEASE_DATE}"
+		(exclude_from_sim no)
+		(at 309.88 23.55 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.5 3.5)
+				(thickness 0.6)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+			(justify left)
+		)
+		(uuid "b1ed060f-2268-4828-9b0b-66062cb5b3cd")
+	)
+	(text "NET CLASSES (PCB)"
+		(exclude_from_sim no)
+		(at 309.88 149.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2507768-9289-4bc1-88ba-86f2cdcb038e")
+	)
+	(text "Stock limité"
+		(exclude_from_sim no)
+		(at 310.88 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "b3572e17-74cd-471a-886a-43abb0f66e49")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 346.44 87.84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "b4a185e0-40ed-451b-9b14-afc8069d8bfb")
+	)
+	(text "Fab min."
+		(exclude_from_sim no)
+		(at 310.88 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "bd6a9dcf-5c9f-40cb-b260-01a329e46967")
+	)
+	(text "Via Ø / drill"
+		(exclude_from_sim no)
+		(at 360.41 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "bfcf270d-80e6-43e5-9617-29cdf7511d47")
+	)
+	(text "Issus du stock"
+		(exclude_from_sim no)
+		(at 310.88 77.68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "c5320939-68d8-4ea3-b9fd-23457d688630")
+	)
+	(text "?? A"
+		(exclude_from_sim no)
+		(at 366.76 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "c581c346-336f-4457-a58f-7c6957a1e900")
+	)
+	(text "Coût stock TTC / carte"
+		(exclude_from_sim no)
+		(at 310.88 82.76 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "c6b756f0-ab8c-446e-aec7-b9d69406593c")
+	)
+	(text "Clearance"
+		(exclude_from_sim no)
+		(at 343.9 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "c7597d4e-7878-4492-8202-7b2f959aeceb")
+	)
+	(text "Source"
+		(exclude_from_sim no)
+		(at 323.58 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "c930cc15-12dd-4922-ad18-8585a1a5c4d7")
+	)
+	(text "0.80 / 0.40 mm"
+		(exclude_from_sim no)
+		(at 360.41 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "ca168486-0a88-4daa-b83d-828616332472")
+	)
+	(text "RELEASED - A board with this schematic has been sent to production."
+		(exclude_from_sim no)
+		(at 309.88 38.95 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "cafb563f-d053-4a8a-9388-f753d9e6f410")
+	)
+	(text "Pastilles CMS (ex. TestPoint_Pad_D1.0mm), face à préciser - sonde à ressort / pointe de touche"
+		(exclude_from_sim no)
+		(at 17.78 150.11 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "cfda9997-f0ec-4e18-bb0f-3bfa814706b6")
+	)
+	(text "+*"
+		(exclude_from_sim no)
+		(at 385.81 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "d115fdb8-d173-4fb2-a0c4-542883186222")
+	)
+	(text "Nets"
+		(exclude_from_sim no)
+		(at 385.81 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "d30cd707-2cd1-4036-8678-3baf6df58016")
+	)
+	(text "NOTES"
+		(exclude_from_sim no)
+		(at 309.88 19.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5501569-2215-4b98-b4d4-0a2201ad0874")
+	)
+	(text "- TND (achat HT x 1,19)"
+		(exclude_from_sim no)
+		(at 346.44 82.76 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "daa66275-7e8d-45f4-a758-da1de26e8dbc")
+	)
+	(text "0.25 mm"
+		(exclude_from_sim no)
+		(at 343.9 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "dd117c96-b310-4d85-9d79-a3fc209df6de")
+	)
+	(text "?? - ?? V"
+		(exclude_from_sim no)
+		(at 348.98 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "deafe71a-1ab6-4028-b772-c41887e7be11")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 310.88 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "e7ef2b3f-b937-493b-827a-a9d78b9e2b2a")
+	)
+	(text "Add a comment here"
+		(exclude_from_sim no)
+		(at 309.88 50 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "e8c6afe6-f85b-4ca1-9243-dba446c42875")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 328.66 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "f58c3aaf-ca87-4252-9085-fa382c6f2a87")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 379.46 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "faab7f37-3387-4a94-acef-746bef50c2ad")
+	)
+	(text "0.80 / 0.40 mm"
+		(exclude_from_sim no)
+		(at 360.41 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "fe052f5f-2858-401d-8096-75a961856041")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 343.9 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "fe37e42e-538e-4eb8-921e-d90c1dc339e9")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 366.76 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "ff9cef8e-66b9-4ef6-9b12-cabdbb328c1d")
+	)
+	(text_box "LAYOUT NOTE:\nAntenne, découplage au plus près des broches, plans de masse, contraintes du boîtier."
+		(exclude_from_sim no)
+		(at 179.832 247.65 0)
+		(size 38.608 36)
+		(margins 2.1 2.1 2.1 2.1)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "00d9cc61-bcea-47d7-8bff-be87bded6ed1")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 80.01 19.05 0)
+		(size 200 12.7)
+		(margins 2 2 2 2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 6 6)
+				(thickness 0.9)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "08a9b8f9-42e2-4f84-a474-de05bcf44a3e")
+	)
+	(text_box "DEBUG NOTE:\nConnecteur de programmation, BOOT / RESET, points de mesure utiles au debug."
+		(exclude_from_sim no)
+		(at 56.388 247.65 0)
+		(size 38.608 36)
+		(margins 1.85 1.85 1.85 1.85)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "23defd12-8c9a-4745-a818-1c3a5fe1d608")
+	)
+	(text_box "ATTENTION:\nContraintes de sécurité ou d'usage : tension max., pile non rechargeable, ESD, polarité..."
+		(exclude_from_sim no)
+		(at 97.536 247.65 0)
+		(size 38.608 36)
+		(margins 1.85 1.85 1.85 1.85)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 250 236 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "2697467d-0762-4e6b-8dc8-47246fb6e128")
+	)
+	(text_box "Power nets (+3V3, +5V, +VIN...) and *GND* nets are assigned automatically. Edit in Schematic Setup → Project → Net Classes."
+		(exclude_from_sim no)
+		(at 309.88 177.8 0)
+		(size 96.52 10.16)
+		(margins 1.0499 1.0499 1.0499 1.0499)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 90 90 90 1)
+			)
+			(justify left top)
+		)
+		(uuid "ca79cdaa-3cbf-40e6-bb44-fe12a994e524")
+	)
+	(text_box "DESIGN NOTE - ARCHITECTURE:\nContrôleur, radio, alimentation : résumer ici les choix structurants de la carte."
+		(exclude_from_sim no)
+		(at 15.24 247.65 0)
+		(size 38.608 36)
+		(margins 1.85 1.85 1.85 1.85)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "db117441-03c9-4e79-bdf4-90961b40eb4b")
+	)
+	(text_box "DESIGN NOTE - ALIMENTATION:\nRails, régulateurs, séquencement, courant max. par rail."
+		(exclude_from_sim no)
+		(at 138.684 247.65 0)
+		(size 38.608 36)
+		(margins 2.1 2.1 2.1 2.1)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "ef19c219-4322-4534-8d4e-039a40006547")
+	)
+	(text_box "Layers ........................ 1 or 2 (double-sided)\nMaterial / thickness ...... FR4 epoxy / 1.6 mm\nCopper ......................... 35/35 µm (default) or 18/18 µm\nSurface finish ............... Immersion Tin\nSolder mask ................. Glossy green\nSilkscreen .................... White (coming soon)\nMin. track / spacing ...... 0.20 / 0.20 mm\nMin. hole / annular ring .. 0.20 / 0.20 mm (via ≥ 0.60 mm)\nMin. hole-to-hole .......... 0.50 mm\nMax. board size ............ 350 x 250 mm\nFiles ............................ Gerber, KiCad, Altium\nSource: inspiretech.tn/pcb-manufacturing"
+		(exclude_from_sim no)
+		(at 309.88 197.03 0)
+		(size 96.52 34.11)
+		(margins 1.375 1.375 1.375 1.375)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f30b86b5-56b8-4507-a533-970268ac18dd")
+	)
+	(polyline
+		(pts
+			(xy 309.88 128.51) (xy 406.4 128.51)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "03b16d1f-a971-4627-bd75-fd430bf7ece7")
+	)
+	(polyline
+		(pts
+			(xy 309.88 75.14) (xy 406.4 75.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "084620de-00a1-415d-a386-fc986cc1a55a")
+	)
+	(polyline
+		(pts
+			(xy 309.88 156.48) (xy 406.4 156.48)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "0c1f01a1-2896-4a03-a70e-93c840f26030")
+	)
+	(polyline
+		(pts
+			(xy 359.41 151.4) (xy 359.41 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "0d4317b6-0853-4f44-8311-983430431693")
+	)
+	(polyline
+		(pts
+			(xy 342.9 151.4) (xy 342.9 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "1b3c7319-8754-4121-a931-e7f9bf64e320")
+	)
+	(polyline
+		(pts
+			(xy 309.88 85.3) (xy 406.4 85.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "2234d858-aae4-4c1c-8205-cc0fc4e64ea0")
+	)
+	(polyline
+		(pts
+			(xy 384.81 151.4) (xy 384.81 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "39ec9fc7-d8d1-4e05-b9e0-ce5c0f969b47")
+	)
+	(polyline
+		(pts
+			(xy 322.58 113.27) (xy 322.58 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "48f6acd8-c53f-49e5-b6a4-fbf51ddd3c38")
+	)
+	(polyline
+		(pts
+			(xy 309.88 123.43) (xy 406.4 123.43)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "490a95f3-4d07-4b31-a76b-a3f4eaf526f5")
+	)
+	(polyline
+		(pts
+			(xy 309.88 166.64) (xy 406.4 166.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "4f41539f-2f3d-42e2-89b5-c88e708c9b6b")
+	)
+	(polyline
+		(pts
+			(xy 378.46 113.27) (xy 378.46 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "61c34f98-5feb-450c-8183-b2e4d0d1a6b9")
+	)
+	(polyline
+		(pts
+			(xy 358.14 41.91) (xy 355.6 45.11)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(uuid "693a0f5f-4453-46df-abda-ee1f369efc09")
+	)
+	(polyline
+		(pts
+			(xy 309.88 171.72) (xy 406.4 171.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "7030a1c5-f96a-4922-9991-4788274d4fdd")
+	)
+	(polyline
+		(pts
+			(xy 365.76 113.27) (xy 365.76 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "7c11168b-5c20-4a8f-a8a5-e5bc21420bc4")
+	)
+	(polyline
+		(pts
+			(xy 355.6 41.91) (xy 358.14 45.11)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(uuid "7d607106-81a8-41bc-b176-8bb06f24e441")
+	)
+	(polyline
+		(pts
+			(xy 309.88 90.38) (xy 406.4 90.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "7d7bb488-ce10-4f68-ae51-e12d83d94e4c")
+	)
+	(polyline
+		(pts
+			(xy 327.66 151.4) (xy 327.66 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "85800de7-04d8-4498-94a3-c968eaf7aa59")
+	)
+	(polyline
+		(pts
+			(xy 345.44 64.98) (xy 345.44 100.54)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "89929f55-ba23-44f6-ba6b-bc181145eab3")
+	)
+	(polyline
+		(pts
+			(xy 304.8 12.7) (xy 304.8 240.03)
+		)
+		(stroke
+			(width 0.3)
+			(type dash)
+			(color 160 160 160 1)
+		)
+		(uuid "8cb8c1a9-9d8c-4fe4-a649-3734f0f5c172")
+	)
+	(polyline
+		(pts
+			(xy 309.88 133.59) (xy 406.4 133.59)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "93a233aa-b60b-4f7c-8dd1-d72c642b2ee5")
+	)
+	(polyline
+		(pts
+			(xy 347.98 113.27) (xy 347.98 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "9ca01fe8-3fb6-4828-84de-67afa3cfde9d")
+	)
+	(polyline
+		(pts
+			(xy 309.88 70.06) (xy 406.4 70.06)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "9ff586bf-7079-472f-971c-f1d486df80d1")
+	)
+	(polyline
+		(pts
+			(xy 12.7 240.03) (xy 407.67 240.03)
+		)
+		(stroke
+			(width 0.3)
+			(type dash)
+			(color 160 160 160 1)
+		)
+		(uuid "a9c1990a-aa31-4256-bf58-e6f192944064")
+	)
+	(polyline
+		(pts
+			(xy 309.88 161.56) (xy 406.4 161.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "b6bc8b16-27fe-4507-91d9-98fb4ac56f40")
+	)
+	(polyline
+		(pts
+			(xy 309.88 80.22) (xy 406.4 80.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "be4d029d-c8b1-44c6-abc9-c5e3bda3f814")
+	)
+	(polyline
+		(pts
+			(xy 309.88 95.46) (xy 406.4 95.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "e4153eb6-cfc8-4aa2-871a-61e29c6b4e7d")
+	)
+	(polyline
+		(pts
+			(xy 309.88 118.35) (xy 406.4 118.35)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "ea7389e8-4bc0-4be2-8a88-3866effc5ce6")
+	)
+	(sheet
+		(at 15.24 46.99)
+		(size 96.52 82.55)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 108 255 125 1)
+		)
+		(fill
+			(color 151 255 210 1)
+		)
+		(uuid "39729901-66f2-44a4-8b18-0733ad3d0859")
+		(property "Sheetname" "PROTECTION"
+			(at 15.24 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PROTECTION.kicad_sch"
+			(at 15.24 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(page "5")
+				)
+			)
+		)
+	)
+)

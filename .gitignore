@@ -1,0 +1,17 @@
+*-backups
+\#auto_saved_files#
+*.xml
+*.lib
+*.lck
+*.bak
+*.kicad_sch-bak
+fp-info-cache
+
+# KiCad autosave / backup files
+_autosave-*
+*-bak
+
+# Historique local KiCad 10, sorties intermédiaires et journaux Board2Pdf
+.history/
+Manufacturing/.board2pdf/
+Templates/Board2Pdf/derniere_generation_*.log
