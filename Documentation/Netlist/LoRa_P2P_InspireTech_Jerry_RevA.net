@@ -1,0 +1,5342 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\belin\\Desktop\\RAPPORTS DE L' ECOLE\\Projet LoRa\\LoRa_P2P_InspireTech_Jerry\\LoRa_P2P_InspireTech_Jerry.kicad_sch")
+		(date "2026-12-20T23:24:08")
+		(tool "Eeschema 10.0.5-rc1")
+		(textvar
+			(name "BOARD_NAME") "LoRa_P2P")
+		(textvar
+			(name "CLIENT") "Jerry")
+		(textvar
+			(name "COMPANY") "InspireTech")
+		(textvar
+			(name "DESIGNER") "Jerry")
+		(textvar
+			(name "DOC_TYPE") "SCHEMATIQUE")
+		(textvar
+			(name "PROJECT_NAME") "LoRa_P2P_InspireTech_Jerry")
+		(textvar
+			(name "RELEASE_DATE") "2026-12-19")
+		(textvar
+			(name "REVIEWER") "Landry Dzuakou")
+		(textvar
+			(name "REVISION") "A")
+		(textvar
+			(name "VARIANT") "RFM96")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Page de garde")
+				(company "InspireTech")
+				(rev "A")
+				(date "2026-12-19")
+				(source "LoRa_P2P_InspireTech_Jerry.kicad_sch")
+				(comment
+					(number "1")
+					(value "LoRa_P2P_InspireTech_Jerry")
+				)
+				(comment
+					(number "2")
+					(value "RFM96")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/ARCHITECTURE/")
+			(tstamps "/e41d5fc6-0fd1-42b7-877a-7a812e172181/")
+			(title_block
+				(title "Architecture - Synoptique")
+				(company "InspireTech")
+				(rev "A")
+				(date "2026-12-19")
+				(source "BLOCK_DIAGRAM.kicad_sch")
+				(comment
+					(number "1")
+					(value "LoRa_P2P_InspireTech_Jerry")
+				)
+				(comment
+					(number "2")
+					(value "RFM96")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/SCHEMA_PRINCIPAL/")
+			(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			(title_block
+				(title "Schéma principal")
+				(company "InspireTech")
+				(rev "A")
+				(date "2026-12-19")
+				(source "SCHEMA_PRINCIPAL.kicad_sch")
+				(comment
+					(number "1")
+					(value "LoRa_P2P_InspireTech_Jerry")
+				)
+				(comment
+					(number "2")
+					(value "RFM96")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "4")
+			(name "/HISTORIQUE/")
+			(tstamps "/4b1e1ea7-7e4c-499a-b761-dda922215f27/")
+			(title_block
+				(title "Historique des révisions")
+				(company "InspireTech")
+				(rev "A")
+				(date "2026-12-19")
+				(source "HISTORIQUE.kicad_sch")
+				(comment
+					(number "1")
+					(value "LoRa_P2P_InspireTech_Jerry")
+				)
+				(comment
+					(number "2")
+					(value "RFM96")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "5")
+			(name "/SCHEMA_PRINCIPAL/PMS/")
+			(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "PROTECTION.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "6")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/")
+			(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/23c77026-7197-4c9b-ab8e-dc0c7b8ec854/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Controleur.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "7")
+			(name "/SCHEMA_PRINCIPAL/RFM96/")
+			(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/3b77abcb-3451-4ba2-94dc-d1b10c05b9c3/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "wirelless_connectivity.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "8")
+			(name "/SCHEMA_PRINCIPAL/POWER SEQUNCE/")
+			(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/ebbdc804-3187-4cc7-b9a8-240f60b4c14a/")
+			(title_block
+				(title "Power - Sequencing")
+				(company "InspireTech")
+				(rev "A")
+				(date "2026-12-19")
+				(source "POWER_SEQUENCING.kicad_sch")
+				(comment
+					(number "1")
+					(value "LoRa_P2P_InspireTech_Jerry")
+				)
+				(comment
+					(number "2")
+					(value "RFM96")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "9")
+			(name "/SCHEMA_PRINCIPAL/BILAN D'ENERGIE/")
+			(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/9bdeb58e-1d3d-456c-8f57-30d705560630/")
+			(title_block
+				(title "Power Tree - Bilan energetique")
+				(company "InspireTech")
+				(rev "A")
+				(date "2026-12-19")
+				(source "BILAN_ENERGIE.kicad_sch")
+				(comment
+					(number "1")
+					(value "LoRa_P2P_InspireTech_Jerry")
+				)
+				(comment
+					(number "2")
+					(value "RFM96")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "BOX1")
+			(value "Kradex Z134 ABS noir")
+			(footprint "CHOTA_MECA:Boitier_Kradex_Z134")
+			(datasheet "https://www.kradex.de/product/gehaeuse_fur_die_wandmontage/z134")
+			(description "Boîtier mural ABS noir Kradex Z134, 148 x 70 x 35 mm. Accueille le PCB 91 x 63 mm sur 4 piliers (entraxe 78 x 37 mm).")
+			(fields
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "KRADEX Z134 ABS (noir)")
+				(field
+					(name "Prix_TTC") "NC")
+				(field
+					(name "Fournisseur") "2B Trading, réf. 0800-96494")
+				(field
+					(name "Footprint") "CHOTA_MECA:Boitier_Kradex_Z134")
+				(field
+					(name "Datasheet") "https://www.kradex.de/product/gehaeuse_fur_die_wandmontage/z134")
+				(field
+					(name "Description") "Boîtier mural ABS noir Kradex Z134, 148 x 70 x 35 mm. Accueille le PCB 91 x 63 mm sur 4 piliers (entraxe 78 x 37 mm).")
+			)
+			(libsource
+				(lib "CHOTA_MECA")
+				(part "Boitier_Kradex_Z134")
+				(description "Boîtier mural ABS noir Kradex Z134, 148 x 70 x 35 mm. Accueille le PCB 91 x 63 mm sur 4 piliers (entraxe 78 x 37 mm).")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "NC")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "KRADEX Z134 ABS (noir)")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "NC")
+			)
+			(property
+				(name "Fournisseur")
+				(value "2B Trading, réf. 0800-96494")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "boitier enclosure kradex Z134 mural")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "6acc4a5c-b2ea-4952-bc8b-fd346b80c51c")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "100nF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "00b7f800-1435-48b4-b3ee-e439b1905989")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "Rouge")
+			(footprint "CHOTA_IHM:LED_1206_3216Metric")
+			(description "LED rouge 1206 (alimentation, LED pilotée), avec 1,2 kΩ : ≈ 1,1 mA")
+			(fields
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Référence_InspireTech") "REF169")
+				(field
+					(name "Manufacturer_Part_Number") "GTG3216SURC")
+				(field
+					(name "Prix_TTC") "0.168")
+				(field
+					(name "Footprint") "CHOTA_IHM:LED_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED rouge 1206 (alimentation, LED pilotée), avec 1,2 kΩ : ≈ 1,1 mA")
+			)
+			(libsource
+				(lib "CHOTA_IHM")
+				(part "LED_Rouge_1206")
+				(description "LED rouge 1206 (alimentation, LED pilotée), avec 1,2 kΩ : ≈ 1,1 mA")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF169")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "GTG3216SURC")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.168")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "51e57cca-5327-49a3-9258-89dcffeee9b2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "MountingHole")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "7888c84e-fdeb-44ff-8d98-6599b2e82ec9")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "MountingHole")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "b2560062-ca23-4d31-bd0c-4ebf1ee9b6eb")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "MountingHole")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "a68291dd-b6a5-41ec-a9cb-31e508847ae7")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "MountingHole")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "67fca418-62a0-45dd-9272-346fb8b51624")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "I2C")
+			(footprint "CHOTA_IHM:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+			(description "Extension I2C, XH 2,5 mm 4 broches : 1 = 3,3 V, 2 = SDA, 3 = SCL, 4 = GND")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF455")
+				(field
+					(name "Manufacturer_Part_Number") "B4B-XH-A(LF)(SN)")
+				(field
+					(name "Prix_TTC") "0.462")
+				(field
+					(name "Footprint") "CHOTA_IHM:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Extension I2C, XH 2,5 mm 4 broches : 1 = 3,3 V, 2 = SDA, 3 = SCL, 4 = GND")
+			)
+			(libsource
+				(lib "CHOTA_IHM")
+				(part "I2C_XH_01x04")
+				(description "Extension I2C, XH 2,5 mm 4 broches : 1 = 3,3 V, 2 = SDA, 3 = SCL, 4 = GND")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF455")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "B4B-XH-A(LF)(SN)")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.462")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "03092c9e-faf9-4b99-8c8e-9150af4df40d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "UART")
+			(footprint "CHOTA_IHM:PinHeader_1x03_P2.54mm_Vertical")
+			(description "Console UART 3,3 V : 1 = TX, 2 = RX, 3 = GND. Barrette mâle 2,54 mm hors stock")
+			(fields
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "NC")
+				(field
+					(name "Prix_TTC") "NC")
+				(field
+					(name "Footprint") "CHOTA_IHM:PinHeader_1x03_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Console UART 3,3 V : 1 = TX, 2 = RX, 3 = GND. Barrette mâle 2,54 mm hors stock")
+			)
+			(libsource
+				(lib "CHOTA_IHM")
+				(part "UART_01x03")
+				(description "Console UART 3,3 V : 1 = TX, 2 = RX, 3 = GND. Barrette mâle 2,54 mm hors stock")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "NC")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "NC")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "NC")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "2b5036cb-6dbc-4551-b4fb-42cf71551f18")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "SWIM")
+			(footprint "CHOTA_MCU:PinHeader_1x04_P2.54mm_Vertical")
+			(description "Connecteur SWIM ST-Link V2 : 1 = 3,3 V, 2 = SWIM, 3 = GND, 4 = NRST. Barrette mâle 2,54 mm hors stock")
+			(fields
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "NC")
+				(field
+					(name "Prix_TTC") "NC")
+				(field
+					(name "Footprint") "CHOTA_MCU:PinHeader_1x04_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Connecteur SWIM ST-Link V2 : 1 = 3,3 V, 2 = SWIM, 3 = GND, 4 = NRST. Barrette mâle 2,54 mm hors stock")
+			)
+			(libsource
+				(lib "CHOTA_MCU")
+				(part "SWIM_01x04")
+				(description "Connecteur SWIM ST-Link V2 : 1 = 3,3 V, 2 = SWIM, 3 = GND, 4 = NRST. Barrette mâle 2,54 mm hors stock")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "NC")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "NC")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "NC")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "6dcd6f82-9344-4f82-bf9a-7e71c9d17acd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "BWU.FL-IPEX1")
+			(footprint "CHOTA_RADIO:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
+			(description "U.FL (IPEX1) en stock, avec câble SMA-K vers IPEX 10 cm REF494 vers l antenne")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF298")
+				(field
+					(name "Manufacturer_Part_Number") "BWU.FL-IPEX1")
+				(field
+					(name "Prix_TTC") "0.252")
+				(field
+					(name "Footprint") "CHOTA_RADIO:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "U.FL (IPEX1) en stock, avec câble SMA-K vers IPEX 10 cm REF494 vers l antenne")
+			)
+			(libsource
+				(lib "CHOTA_RADIO")
+				(part "UFL_IPEX1")
+				(description "U.FL (IPEX1) en stock, avec câble SMA-K vers IPEX 10 cm REF494 vers l antenne")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF298")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "BWU.FL-IPEX1")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.252")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "dc110d34-ee71-49ba-b170-282253f9ce6a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "USB4125-GF-A")
+			(footprint "CHOTA_ALIM:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal")
+			(datasheet "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+			(description "USB-C alimentation seule 6 broches (hors stock InspireTech)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "USB4125-GF-A")
+				(field
+					(name "Prix_TTC") "NC")
+				(field
+					(name "Footprint") "CHOTA_ALIM:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal")
+				(field
+					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+				(field
+					(name "Description") "USB-C alimentation seule 6 broches (hors stock InspireTech)")
+			)
+			(libsource
+				(lib "CHOTA_ALIM")
+				(part "USB_C_Receptacle_PowerOnly_6P")
+				(description "USB-C alimentation seule 6 broches (hors stock InspireTech)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "NC")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "USB4125-GF-A")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "NC")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb universal serial bus type-C power-only charging-only 6P 6C")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "USB*C*Receptacle*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "8a03ce77-42bc-44d4-b2db-5e055199cee4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "SH")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "CHOTA_PASSIFS:R_0603_1608Metric")
+			(description "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF085")
+				(field
+					(name "Manufacturer_Part_Number") "RC0603FR-0710KL")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "R_10k_0603")
+				(description "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF085")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "48c20b2c-6f36-48e0-b3b9-c7b18283a928")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "1.2k")
+			(footprint "CHOTA_PASSIFS:R_1206_3216Metric")
+			(description "1,2 kΩ 1206 : résistance des LED")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF089")
+				(field
+					(name "Manufacturer_Part_Number") "FRC1206J122 TS")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1,2 kΩ 1206 : résistance des LED")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "R_1k2_1206")
+				(description "1,2 kΩ 1206 : résistance des LED")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF089")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FRC1206J122 TS")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "daffe64d-ef9c-46f7-811d-469f4b1eeff9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "5.1k")
+			(footprint "CHOTA_PASSIFS:R_1206_3216Metric")
+			(description "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF536")
+				(field
+					(name "Manufacturer_Part_Number") "RC1206JR-075K1L")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "R_5k1_1206")
+				(description "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF536")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "RC1206JR-075K1L")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "f69a4dd4-704a-44dc-92a1-c1d4cc2f1bc0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "5.1k")
+			(footprint "CHOTA_PASSIFS:R_1206_3216Metric")
+			(description "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF536")
+				(field
+					(name "Manufacturer_Part_Number") "RC1206JR-075K1L")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "R_5k1_1206")
+				(description "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF536")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "RC1206JR-075K1L")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "d52c2b85-770d-4324-ab6b-afa573157018")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "SKRKAEE020")
+			(footprint "CHOTA_IHM:SW_Push_SPST_NO_Alps_SKRK")
+			(description "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF291")
+				(field
+					(name "Manufacturer_Part_Number") "SKRKAEE020")
+				(field
+					(name "Prix_TTC") "0.924")
+				(field
+					(name "Footprint") "CHOTA_IHM:SW_Push_SPST_NO_Alps_SKRK")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+			)
+			(libsource
+				(lib "CHOTA_IHM")
+				(part "SW_Push_SKRK")
+				(description "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF291")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "SKRKAEE020")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.924")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "e1c2cd54-9432-47ab-9e3d-9e920e2382a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "SCHEMA_PRINCIPAL")
+			)
+			(property
+				(name "Sheetfile")
+				(value "SCHEMA_PRINCIPAL.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/")
+			)
+			(tstamps "2b96c7aa-44f0-4235-888f-bac5aa790e3e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C101")
+			(value "100nF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "c81d53a1-08e6-490a-b6c6-37efa5985ab9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C102")
+			(value "DNM")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "bcfb4043-bba1-45a5-819c-cce2dce2f6e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C103")
+			(value "100nF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "938d8d27-c6a4-44bc-acd9-dc90460706d3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C104")
+			(value "100nF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "3b2d9e2e-1eb1-42ff-8b33-221d9606e1f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C401")
+			(value "1uF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF336")
+				(field
+					(name "Manufacturer_Part_Number") "CL21B105KBFNNNE")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_1uF_0805")
+				(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF336")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "CL21B105KBFNNNE")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "fc7174a0-a0ec-42db-95b6-854a9f18efcf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C402")
+			(value "1uF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF336")
+				(field
+					(name "Manufacturer_Part_Number") "CL21B105KBFNNNE")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_1uF_0805")
+				(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF336")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "CL21B105KBFNNNE")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "ef04d4cd-4dea-4f1b-9b9a-f34463c7fa45")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C403")
+			(value "1uF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF336")
+				(field
+					(name "Manufacturer_Part_Number") "CL21B105KBFNNNE")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_1uF_0805")
+				(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF336")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "CL21B105KBFNNNE")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "d372e30e-b4f1-4e93-9d0d-a9525aeb09f9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D101")
+			(value "SMBJ5.0A")
+			(footprint "CHOTA_ALIM:D_SMB")
+			(description "Diode TVS 5 V unidirectionnelle SMB sur VBUS, au plus près du connecteur")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF412")
+				(field
+					(name "Manufacturer_Part_Number") "SMBJ5.0A")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_ALIM:D_SMB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode TVS 5 V unidirectionnelle SMB sur VBUS, au plus près du connecteur")
+			)
+			(libsource
+				(lib "CHOTA_ALIM")
+				(part "TVS_SMBJ5.0A")
+				(description "Diode TVS 5 V unidirectionnelle SMB sur VBUS, au plus près du connecteur")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF412")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "SMBJ5.0A")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode TVS thyrector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "dcedfa11-8d1c-469c-98c8-732ecd6b533c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F101")
+			(value "PTC 0.5A")
+			(footprint "CHOTA_ALIM:Fuse_1206_3216Metric")
+			(description "Fusible réarmable 1206, maintien 500 mA")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF440")
+				(field
+					(name "Manufacturer_Part_Number") "1206L050YR")
+				(field
+					(name "Prix_TTC") "0.756")
+				(field
+					(name "Footprint") "CHOTA_ALIM:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fusible réarmable 1206, maintien 500 mA")
+			)
+			(libsource
+				(lib "CHOTA_ALIM")
+				(part "PTC_1206L050YR")
+				(description "Fusible réarmable 1206, maintien 500 mA")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF440")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "1206L050YR")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.756")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "ea8f10ef-181a-48a1-9c88-cd080636cdeb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "JP1")
+			(value "Jumper_3_Open")
+			(footprint "Jumper:SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm")
+			(description "Jumper, 3-pole, both open")
+			(fields
+				(field
+					(name "Footprint") "Jumper:SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Jumper, 3-pole, both open")
+			)
+			(libsource
+				(lib "Jumper")
+				(part "Jumper_3_Open")
+				(description "Jumper, 3-pole, both open")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Jumper SPDT")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Jumper* TestPoint*3Pads* TestPoint*Bridge*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "f8c44ddd-1aad-4961-896e-f791e976c1f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "AO3401A")
+			(footprint "CHOTA_ALIM:SOT-23")
+			(datasheet "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf")
+			(description "MOSFET P anti-inversion, chute quasi nulle (variante de SS14)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF461")
+				(field
+					(name "Manufacturer_Part_Number") "AO3401A")
+				(field
+					(name "Prix_TTC") "1.008")
+				(field
+					(name "Footprint") "CHOTA_ALIM:SOT-23")
+				(field
+					(name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf")
+				(field
+					(name "Description") "MOSFET P anti-inversion, chute quasi nulle (variante de SS14)")
+			)
+			(libsource
+				(lib "CHOTA_ALIM")
+				(part "AO3401A")
+				(description "MOSFET P anti-inversion, chute quasi nulle (variante de SS14)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF461")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "AO3401A")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "1.008")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "P-Channel MOSFET")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "14d64cae-c9f5-460e-aa44-67d33c4c87e7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R101")
+			(value "0")
+			(footprint "CHOTA_PASSIFS:R_1206_3216Metric")
+			(description "1,2 kΩ 1206 : résistance des LED")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF089")
+				(field
+					(name "Manufacturer_Part_Number") "FRC1206J122 TS")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1,2 kΩ 1206 : résistance des LED")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "R_1k2_1206")
+				(description "1,2 kΩ 1206 : résistance des LED")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF089")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FRC1206J122 TS")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "fde1c387-c43a-40cb-b647-b4a1f826b06c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U401")
+			(value "AP2112K-3.3")
+			(footprint "CHOTA_ALIM:SOT-23-5")
+			(datasheet "https://www.diodes.com/assets/Datasheets/AP2112.pdf")
+			(description "LDO 3,3 V 600 mA, chute 250 mV : choix conseillé")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF182")
+				(field
+					(name "Manufacturer_Part_Number") "AP2112K-3.3TRG1")
+				(field
+					(name "Prix_TTC") "0.672")
+				(field
+					(name "Footprint") "CHOTA_ALIM:SOT-23-5")
+				(field
+					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP2112.pdf")
+				(field
+					(name "Description") "LDO 3,3 V 600 mA, chute 250 mV : choix conseillé")
+			)
+			(libsource
+				(lib "CHOTA_ALIM")
+				(part "AP2112K-3.3")
+				(description "LDO 3,3 V 600 mA, chute 250 mV : choix conseillé")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF182")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "AP2112K-3.3TRG1")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.672")
+			)
+			(property
+				(name "Sheetname")
+				(value "PMS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "PROTECTION.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "linear regulator ldo fixed positive")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23?5*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/PMS/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859/")
+			)
+			(tstamps "59b259ac-ec32-47c0-a0c6-e56ec919a223")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "STM8S003F3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Controleur.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/STM8S003F3/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/23c77026-7197-4c9b-ab8e-dc0c7b8ec854/")
+			)
+			(tstamps "a41b7a3e-d32a-4e7e-8880-faf39c413725")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "1uF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF336")
+				(field
+					(name "Manufacturer_Part_Number") "CL21B105KBFNNNE")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_1uF_0805")
+				(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF336")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "CL21B105KBFNNNE")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "STM8S003F3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Controleur.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/STM8S003F3/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/23c77026-7197-4c9b-ab8e-dc0c7b8ec854/")
+			)
+			(tstamps "f8d0f4a4-736e-41c4-b9c8-7afc055f44f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "100nF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "STM8S003F3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Controleur.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/STM8S003F3/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/23c77026-7197-4c9b-ab8e-dc0c7b8ec854/")
+			)
+			(tstamps "e2e017eb-b36b-4931-8fc0-46f7c79279fe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10k")
+			(footprint "CHOTA_PASSIFS:R_0603_1608Metric")
+			(description "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF085")
+				(field
+					(name "Manufacturer_Part_Number") "RC0603FR-0710KL")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "R_10k_0603")
+				(description "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF085")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "STM8S003F3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Controleur.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/STM8S003F3/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/23c77026-7197-4c9b-ab8e-dc0c7b8ec854/")
+			)
+			(tstamps "4551d8c0-d252-48b5-958a-99fa6db124e4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "SKRKAEE020")
+			(footprint "CHOTA_IHM:SW_Push_SPST_NO_Alps_SKRK")
+			(description "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF291")
+				(field
+					(name "Manufacturer_Part_Number") "SKRKAEE020")
+				(field
+					(name "Prix_TTC") "0.924")
+				(field
+					(name "Footprint") "CHOTA_IHM:SW_Push_SPST_NO_Alps_SKRK")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+			)
+			(libsource
+				(lib "CHOTA_IHM")
+				(part "SW_Push_SKRK")
+				(description "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF291")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "SKRKAEE020")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.924")
+			)
+			(property
+				(name "Sheetname")
+				(value "STM8S003F3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Controleur.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/STM8S003F3/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/23c77026-7197-4c9b-ab8e-dc0c7b8ec854/")
+			)
+			(tstamps "9be8c4e3-3fec-4d2b-a43a-a3aa2de8cd39")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "STM8S003F3P6")
+			(footprint "CHOTA_MCU:TSSOP-20_4.4x6.5mm_P0.65mm")
+			(datasheet "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf")
+			(description "STM8S003F3, 16 MHz, Flash 8 Ko, RAM 1 Ko, EEPROM 128 o, 2,95-5,5 V, TSSOP-20 (stock InspireTech)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF245")
+				(field
+					(name "Manufacturer_Part_Number") "STM8S003F3P6TR")
+				(field
+					(name "Prix_TTC") "1.891")
+				(field
+					(name "Footprint") "CHOTA_MCU:TSSOP-20_4.4x6.5mm_P0.65mm")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf")
+				(field
+					(name "Description") "STM8S003F3, 16 MHz, Flash 8 Ko, RAM 1 Ko, EEPROM 128 o, 2,95-5,5 V, TSSOP-20 (stock InspireTech)")
+			)
+			(libsource
+				(lib "CHOTA_MCU")
+				(part "STM8S003F3P6")
+				(description "STM8S003F3, 16 MHz, Flash 8 Ko, RAM 1 Ko, EEPROM 128 o, 2,95-5,5 V, TSSOP-20 (stock InspireTech)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF245")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "STM8S003F3P6TR")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "1.891")
+			)
+			(property
+				(name "Sheetname")
+				(value "STM8S003F3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Controleur.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "STM8S Mainstream Value line 8-bit, 16MHz, 1k RAM, 128 EEPROM")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TSSOP*4.4x6.5mm*P0.65mm*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/STM8S003F3/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/23c77026-7197-4c9b-ab8e-dc0c7b8ec854/")
+			)
+			(tstamps "ce1b4ab8-6cc8-47db-ae57-145aa6526a4d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "22uF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "22 µF 0805 X5R : réservoir 3,3 V de la radio (≥ 10 µF demandé)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF363")
+				(field
+					(name "Manufacturer_Part_Number") "CL21A226MAQNNNE")
+				(field
+					(name "Prix_TTC") "0.294")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "22 µF 0805 X5R : réservoir 3,3 V de la radio (≥ 10 µF demandé)")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_22uF_0805")
+				(description "22 µF 0805 X5R : réservoir 3,3 V de la radio (≥ 10 µF demandé)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF363")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "CL21A226MAQNNNE")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.294")
+			)
+			(property
+				(name "Sheetname")
+				(value "RFM96")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wirelless_connectivity.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/RFM96/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/3b77abcb-3451-4ba2-94dc-d1b10c05b9c3/")
+			)
+			(tstamps "3b557dbf-6abb-4532-8288-7401f01ed034")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF")
+			(footprint "CHOTA_PASSIFS:C_0805_2012Metric")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(fields
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(libsource
+				(lib "CHOTA_PASSIFS")
+				(part "C_100nF_0805")
+				(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "REF449")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "FCC0805B104K500DT")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "0.840")
+			)
+			(property
+				(name "Sheetname")
+				(value "RFM96")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wirelless_connectivity.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/RFM96/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/3b77abcb-3451-4ba2-94dc-d1b10c05b9c3/")
+			)
+			(tstamps "57433526-0b0a-4154-a821-402ba877befb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "RFM96W-433S2")
+			(footprint "CHOTA_RADIO:HOPERF_RFM9XW_SMD")
+			(datasheet "https://www.hoperf.com/data/upload/portal/20181127/5bfcc0ac60235.pdf")
+			(description "Module LoRa HopeRF 433 MHz, compatible SX1276 (hors boutique : fourni avec le kit)")
+			(fields
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "RFM96W-433S2")
+				(field
+					(name "Prix_TTC") "NC")
+				(field
+					(name "Footprint") "CHOTA_RADIO:HOPERF_RFM9XW_SMD")
+				(field
+					(name "Datasheet") "https://www.hoperf.com/data/upload/portal/20181127/5bfcc0ac60235.pdf")
+				(field
+					(name "Description") "Module LoRa HopeRF 433 MHz, compatible SX1276 (hors boutique : fourni avec le kit)")
+			)
+			(libsource
+				(lib "CHOTA_RADIO")
+				(part "RFM96W-433S2")
+				(description "Module LoRa HopeRF 433 MHz, compatible SX1276 (hors boutique : fourni avec le kit)")
+			)
+			(property
+				(name "Référence_InspireTech")
+				(value "NC")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "RFM96W-433S2")
+			)
+			(property
+				(name "Prix_TTC")
+				(value "NC")
+			)
+			(property
+				(name "Sheetname")
+				(value "RFM96")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wirelless_connectivity.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Low power long range transceiver module")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "HOPERF*RFM9XW*")
+			)
+			(sheetpath
+				(names "/SCHEMA_PRINCIPAL/RFM96/")
+				(tstamps "/0f752161-ef4f-49bd-a14d-7d2280d81aba/3b77abcb-3451-4ba2-94dc-d1b10c05b9c3/")
+			)
+			(tstamps "fdd1e81c-150b-46f8-8c06-71e144c89d37")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "CHOTA_ALIM")
+			(part "AO3401A")
+			(description "MOSFET P anti-inversion, chute quasi nulle (variante de SS14)")
+			(docs "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "AO3401A")
+				(field
+					(name "Footprint") "CHOTA_ALIM:SOT-23")
+				(field
+					(name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf")
+				(field
+					(name "Description") "MOSFET P anti-inversion, chute quasi nulle (variante de SS14)")
+				(field
+					(name "Référence_InspireTech") "REF461")
+				(field
+					(name "Manufacturer_Part_Number") "AO3401A")
+				(field
+					(name "Prix_TTC") "1.008")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_ALIM")
+			(part "AP2112K-3.3")
+			(description "LDO 3,3 V 600 mA, chute 250 mV : choix conseillé")
+			(docs "https://www.diodes.com/assets/Datasheets/AP2112.pdf")
+			(footprints
+				(fp "SOT?23?5*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "AP2112K-3.3")
+				(field
+					(name "Footprint") "CHOTA_ALIM:SOT-23-5")
+				(field
+					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP2112.pdf")
+				(field
+					(name "Description") "LDO 3,3 V 600 mA, chute 250 mV : choix conseillé")
+				(field
+					(name "Référence_InspireTech") "REF182")
+				(field
+					(name "Manufacturer_Part_Number") "AP2112K-3.3TRG1")
+				(field
+					(name "Prix_TTC") "0.672")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "5")
+					(name "VOUT")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_ALIM")
+			(part "PTC_1206L050YR")
+			(description "Fusible réarmable 1206, maintien 500 mA")
+			(footprints
+				(fp "*polyfuse*")
+				(fp "*PTC*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "PTC 0.5A")
+				(field
+					(name "Footprint") "CHOTA_ALIM:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fusible réarmable 1206, maintien 500 mA")
+				(field
+					(name "Référence_InspireTech") "REF440")
+				(field
+					(name "Manufacturer_Part_Number") "1206L050YR")
+				(field
+					(name "Prix_TTC") "0.756")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_ALIM")
+			(part "TVS_SMBJ5.0A")
+			(description "Diode TVS 5 V unidirectionnelle SMB sur VBUS, au plus près du connecteur")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SMBJ5.0A")
+				(field
+					(name "Footprint") "CHOTA_ALIM:D_SMB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode TVS 5 V unidirectionnelle SMB sur VBUS, au plus près du connecteur")
+				(field
+					(name "Référence_InspireTech") "REF412")
+				(field
+					(name "Manufacturer_Part_Number") "SMBJ5.0A")
+				(field
+					(name "Prix_TTC") "0.840")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_ALIM")
+			(part "USB_C_Receptacle_PowerOnly_6P")
+			(description "USB-C alimentation seule 6 broches (hors stock InspireTech)")
+			(docs "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+			(footprints
+				(fp "USB*C*Receptacle*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB4125-GF-A")
+				(field
+					(name "Footprint") "CHOTA_ALIM:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal")
+				(field
+					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+				(field
+					(name "Description") "USB-C alimentation seule 6 broches (hors stock InspireTech)")
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "USB4125-GF-A")
+				(field
+					(name "Prix_TTC") "NC")
+			)
+			(pins
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_IHM")
+			(part "I2C_XH_01x04")
+			(description "Extension I2C, XH 2,5 mm 4 broches : 1 = 3,3 V, 2 = SDA, 3 = SCL, 4 = GND")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "I2C")
+				(field
+					(name "Footprint") "CHOTA_IHM:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Extension I2C, XH 2,5 mm 4 broches : 1 = 3,3 V, 2 = SDA, 3 = SCL, 4 = GND")
+				(field
+					(name "Référence_InspireTech") "REF455")
+				(field
+					(name "Manufacturer_Part_Number") "B4B-XH-A(LF)(SN)")
+				(field
+					(name "Prix_TTC") "0.462")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_IHM")
+			(part "LED_Rouge_1206")
+			(description "LED rouge 1206 (alimentation, LED pilotée), avec 1,2 kΩ : ≈ 1,1 mA")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "Rouge")
+				(field
+					(name "Footprint") "CHOTA_IHM:LED_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED rouge 1206 (alimentation, LED pilotée), avec 1,2 kΩ : ≈ 1,1 mA")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Référence_InspireTech") "REF169")
+				(field
+					(name "Manufacturer_Part_Number") "GTG3216SURC")
+				(field
+					(name "Prix_TTC") "0.168")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_IHM")
+			(part "SW_Push_SKRK")
+			(description "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SKRKAEE020")
+				(field
+					(name "Footprint") "CHOTA_IHM:SW_Push_SPST_NO_Alps_SKRK")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)")
+				(field
+					(name "Référence_InspireTech") "REF291")
+				(field
+					(name "Manufacturer_Part_Number") "SKRKAEE020")
+				(field
+					(name "Prix_TTC") "0.924")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_IHM")
+			(part "UART_01x03")
+			(description "Console UART 3,3 V : 1 = TX, 2 = RX, 3 = GND. Barrette mâle 2,54 mm hors stock")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "UART")
+				(field
+					(name "Footprint") "CHOTA_IHM:PinHeader_1x03_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Console UART 3,3 V : 1 = TX, 2 = RX, 3 = GND. Barrette mâle 2,54 mm hors stock")
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "NC")
+				(field
+					(name "Prix_TTC") "NC")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_MCU")
+			(part "STM8S003F3P6")
+			(description "STM8S003F3, 16 MHz, Flash 8 Ko, RAM 1 Ko, EEPROM 128 o, 2,95-5,5 V, TSSOP-20 (stock InspireTech)")
+			(docs "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf")
+			(footprints
+				(fp "TSSOP*4.4x6.5mm*P0.65mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "STM8S003F3P6")
+				(field
+					(name "Footprint") "CHOTA_MCU:TSSOP-20_4.4x6.5mm_P0.65mm")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf")
+				(field
+					(name "Description") "STM8S003F3, 16 MHz, Flash 8 Ko, RAM 1 Ko, EEPROM 128 o, 2,95-5,5 V, TSSOP-20 (stock InspireTech)")
+				(field
+					(name "Référence_InspireTech") "REF245")
+				(field
+					(name "Manufacturer_Part_Number") "STM8S003F3P6TR")
+				(field
+					(name "Prix_TTC") "1.891")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "PD4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "PD5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "PD6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "NRST")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "PA1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "PA2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "VCAP")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "PA3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "PB5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "PB4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "PC3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "PC4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "PC5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "PC6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "PC7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "PD1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "PD2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "PD3")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_MCU")
+			(part "SWIM_01x04")
+			(description "Connecteur SWIM ST-Link V2 : 1 = 3,3 V, 2 = SWIM, 3 = GND, 4 = NRST. Barrette mâle 2,54 mm hors stock")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "SWIM")
+				(field
+					(name "Footprint") "CHOTA_MCU:PinHeader_1x04_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Connecteur SWIM ST-Link V2 : 1 = 3,3 V, 2 = SWIM, 3 = GND, 4 = NRST. Barrette mâle 2,54 mm hors stock")
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "NC")
+				(field
+					(name "Prix_TTC") "NC")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_MECA")
+			(part "Boitier_Kradex_Z134")
+			(description "Boîtier mural ABS noir Kradex Z134, 148 x 70 x 35 mm. Accueille le PCB 91 x 63 mm sur 4 piliers (entraxe 78 x 37 mm).")
+			(docs "https://www.kradex.de/product/gehaeuse_fur_die_wandmontage/z134")
+			(fields
+				(field
+					(name "Reference") "BOX")
+				(field
+					(name "Value") "Kradex Z134 ABS noir")
+				(field
+					(name "Footprint") "CHOTA_MECA:Boitier_Kradex_Z134")
+				(field
+					(name "Datasheet") "https://www.kradex.de/product/gehaeuse_fur_die_wandmontage/z134")
+				(field
+					(name "Description") "Boîtier mural ABS noir Kradex Z134, 148 x 70 x 35 mm. Accueille le PCB 91 x 63 mm sur 4 piliers (entraxe 78 x 37 mm).")
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "KRADEX Z134 ABS (noir)")
+				(field
+					(name "Prix_TTC") "NC")
+				(field
+					(name "Fournisseur") "2B Trading, réf. 0800-96494")
+			)
+		)
+		(libpart
+			(lib "CHOTA_PASSIFS")
+			(part "C_100nF_0805")
+			(description "100 nF 0805 X7R 50 V : découplage VDD, radio")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "100nF")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "100 nF 0805 X7R 50 V : découplage VDD, radio")
+				(field
+					(name "Référence_InspireTech") "REF449")
+				(field
+					(name "Manufacturer_Part_Number") "FCC0805B104K500DT")
+				(field
+					(name "Prix_TTC") "0.840")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_PASSIFS")
+			(part "C_1uF_0805")
+			(description "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "1uF")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO")
+				(field
+					(name "Référence_InspireTech") "REF336")
+				(field
+					(name "Manufacturer_Part_Number") "CL21B105KBFNNNE")
+				(field
+					(name "Prix_TTC") "0.840")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_PASSIFS")
+			(part "C_22uF_0805")
+			(description "22 µF 0805 X5R : réservoir 3,3 V de la radio (≥ 10 µF demandé)")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "22uF")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "22 µF 0805 X5R : réservoir 3,3 V de la radio (≥ 10 µF demandé)")
+				(field
+					(name "Référence_InspireTech") "REF363")
+				(field
+					(name "Manufacturer_Part_Number") "CL21A226MAQNNNE")
+				(field
+					(name "Prix_TTC") "0.294")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_PASSIFS")
+			(part "R_10k_0603")
+			(description "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "10k")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "10 kΩ 0603 : tirage optionnel (NSS, bouton)")
+				(field
+					(name "Référence_InspireTech") "REF085")
+				(field
+					(name "Manufacturer_Part_Number") "RC0603FR-0710KL")
+				(field
+					(name "Prix_TTC") "0.840")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_PASSIFS")
+			(part "R_1k2_1206")
+			(description "1,2 kΩ 1206 : résistance des LED")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "1.2k")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1,2 kΩ 1206 : résistance des LED")
+				(field
+					(name "Référence_InspireTech") "REF089")
+				(field
+					(name "Manufacturer_Part_Number") "FRC1206J122 TS")
+				(field
+					(name "Prix_TTC") "0.840")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_PASSIFS")
+			(part "R_5k1_1206")
+			(description "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "5.1k")
+				(field
+					(name "Footprint") "CHOTA_PASSIFS:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "5,1 kΩ 1206 : CC1 et CC2 de l USB-C")
+				(field
+					(name "Référence_InspireTech") "REF536")
+				(field
+					(name "Manufacturer_Part_Number") "RC1206JR-075K1L")
+				(field
+					(name "Prix_TTC") "0.840")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_RADIO")
+			(part "RFM96W-433S2")
+			(description "Module LoRa HopeRF 433 MHz, compatible SX1276 (hors boutique : fourni avec le kit)")
+			(docs "https://www.hoperf.com/data/upload/portal/20181127/5bfcc0ac60235.pdf")
+			(footprints
+				(fp "HOPERF*RFM9XW*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "RFM96W-433S2")
+				(field
+					(name "Footprint") "CHOTA_RADIO:HOPERF_RFM9XW_SMD")
+				(field
+					(name "Datasheet") "https://www.hoperf.com/data/upload/portal/20181127/5bfcc0ac60235.pdf")
+				(field
+					(name "Description") "Module LoRa HopeRF 433 MHz, compatible SX1276 (hors boutique : fourni avec le kit)")
+				(field
+					(name "Référence_InspireTech") "NC")
+				(field
+					(name "Manufacturer_Part_Number") "RFM96W-433S2")
+				(field
+					(name "Prix_TTC") "NC")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "MISO")
+					(type "output")
+				)
+				(pin
+					(num "3")
+					(name "MOSI")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "SCK")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "NSS")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "RESET")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "DIO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "9")
+					(name "ANT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "DIO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "DIO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "3.3V")
+					(type "power_in")
+				)
+				(pin
+					(num "14")
+					(name "DIO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "DIO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "DIO2")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "CHOTA_RADIO")
+			(part "UFL_IPEX1")
+			(description "U.FL (IPEX1) en stock, avec câble SMA-K vers IPEX 10 cm REF494 vers l antenne")
+			(footprints
+				(fp "*BNC*")
+				(fp "*SMA*")
+				(fp "*SMB*")
+				(fp "*SMC*")
+				(fp "*Cinch*")
+				(fp "*LEMO*")
+				(fp "*UMRF*")
+				(fp "*MCX*")
+				(fp "*U.FL*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "BWU.FL-IPEX1")
+				(field
+					(name "Footprint") "CHOTA_RADIO:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "U.FL (IPEX1) en stock, avec câble SMA-K vers IPEX 10 cm REF494 vers l antenne")
+				(field
+					(name "Référence_InspireTech") "REF298")
+				(field
+					(name "Manufacturer_Part_Number") "BWU.FL-IPEX1")
+				(field
+					(name "Prix_TTC") "0.252")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "In")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Ext")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Jumper")
+			(part "Jumper_3_Open")
+			(description "Jumper, 3-pole, both open")
+			(footprints
+				(fp "Jumper*")
+				(fp "TestPoint*3Pads*")
+				(fp "TestPoint*Bridge*")
+			)
+			(fields
+				(field
+					(name "Reference") "JP")
+				(field
+					(name "Value") "Jumper_3_Open")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Jumper, 3-pole, both open")
+				(field
+					(name "KLC_S5.1") "This is a generic symbol, it has fp-filter, but no default footprint")
+				(field
+					(name "KLC_S3.3") "Graphical-Symbol: thickness is 6mm, fill is background")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "CHOTA_ALIM")
+			(uri "${KIPRJMOD}/lib/lib_sym/CHOTA_ALIM.kicad_sym")
+		)
+		(library
+			(logical "CHOTA_IHM")
+			(uri "${KIPRJMOD}/lib/lib_sym/CHOTA_IHM.kicad_sym")
+		)
+		(library
+			(logical "CHOTA_MCU")
+			(uri "${KIPRJMOD}/lib/lib_sym/CHOTA_MCU.kicad_sym")
+		)
+		(library
+			(logical "CHOTA_MECA")
+			(uri "${KIPRJMOD}/lib/lib_sym/CHOTA_MECA.kicad_sym")
+		)
+		(library
+			(logical "CHOTA_PASSIFS")
+			(uri "${KIPRJMOD}/lib/lib_sym/CHOTA_PASSIFS.kicad_sym")
+		)
+		(library
+			(logical "CHOTA_RADIO")
+			(uri "${KIPRJMOD}/lib/lib_sym/CHOTA_RADIO.kicad_sym")
+		)
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Jumper")
+			(uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Power")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C402")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C403")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "3.3V_13")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "VDD_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U401")
+				(pin "5")
+				(pinfunction "VOUT_5")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Power")
+			(node
+				(ref "C103")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C401")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F101")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP1")
+				(pin "3")
+				(pinfunction "B_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U401")
+				(pin "1")
+				(pinfunction "VIN_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "/SCHEMA_PRINCIPAL/PMS/Ctrl_EN")
+			(class "Default")
+			(node
+				(ref "JP1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/SCHEMA_PRINCIPAL/RFM96/RF_ANT")
+			(class "RF_50R,Default")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "In_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "ANT_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "/SCHEMA_PRINCIPAL/RFM96/RF_DIO")
+			(class "SPI_RF,Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "DIO0_14")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "PD3_20")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "/SCHEMA_PRINCIPAL/RFM96/RF_MISO")
+			(class "SPI_RF,Default")
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "MISO_2")
+				(pintype "output")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "PC7_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "/SCHEMA_PRINCIPAL/RFM96/RF_MOSI")
+			(class "SPI_RF,BUS_SERIE,Default")
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "MOSI_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "PC6_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/SCHEMA_PRINCIPAL/RFM96/RF_NSS")
+			(class "SPI_RF,Default")
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "NSS_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "PA3_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/SCHEMA_PRINCIPAL/RFM96/RF_RESET")
+			(class "SPI_RF,Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "RESET_6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "PC4_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/SCHEMA_PRINCIPAL/RFM96/RF_SCK")
+			(class "SPI_RF,BUS_SERIE,Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "SCK_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "PC5_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/BIN_USER")
+			(class "Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "PC3_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/I2C_SCL")
+			(class "BUS_SERIE,Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "PB4_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/I2C_SDA")
+			(class "BUS_SERIE,Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "PB5_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/LED_USER")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "PD4_1")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/NRST")
+			(class "BUS_SERIE,Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "NRST_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "16")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/SWIM")
+			(class "BUS_SERIE,Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "PD1_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/UART1_RX")
+			(class "BUS_SERIE,Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "PD6_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "18")
+			(name "/SCHEMA_PRINCIPAL/STM8S003F3/UART1_TX")
+			(class "BUS_SERIE,Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "PD5_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "19")
+			(name "GND")
+			(class "GND")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C101")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C102")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C103")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C401")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C402")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C403")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D101")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Ext_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "R101")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "GND_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "VSS_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U401")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(J5-CC1)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(J5-CC2)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(JP1-C)")
+			(class "Default")
+			(node
+				(ref "JP1")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U401")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(Q1-G)")
+			(class "Default")
+			(node
+				(ref "C102")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R101")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(Q1-S)")
+			(class "Default")
+			(node
+				(ref "F101")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(U2-VCAP)")
+			(class "Default")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "VCAP_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "VBUS")
+			(class "Power")
+			(node
+				(ref "C101")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D101")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "unconnected-(U1-DIO1-Pad15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "DIO1_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "29")
+			(name "unconnected-(U1-DIO2-Pad16)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "DIO2_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(U1-DIO3-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "DIO3_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(U1-DIO4-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "DIO4_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(U1-DIO5-Pad7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "DIO5_7")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(U2-PA1-Pad5)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "PA1_5")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(U2-PA2-Pad6)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "PA2_6")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(U2-PD2-Pad19)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "PD2_19")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(U401-NC-Pad4)")
+			(class "Default")
+			(node
+				(ref "U401")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "no_connect")
+			)
+		)
+	)
+)

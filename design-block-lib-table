@@ -1,0 +1,5 @@
+(design_block_lib_table
+	(version 7)
+	(lib (name "wirelless_connectivity") (type "KiCad") (uri "C:/Users/belin/Desktop/RAPPORTS DE L' ECOLE/Projet LoRa/GITHUB PROJET/LORA_P2P/Documentation/Bloc_De_Conception/wirelless_connectivity.kicad_blocks") (options "") (descr ""))
+	(lib (name "Controlleur") (type "KiCad") (uri "C:/Users/belin/Desktop/RAPPORTS DE L' ECOLE/Projet LoRa/GITHUB PROJET/LoRa_P2P_SofMba/Documentation/Bloc Du Conception/Controlleur.kicad_blocks") (options "") (descr ""))
+)

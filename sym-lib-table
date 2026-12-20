@@ -5,4 +5,5 @@
 	(lib (name "CHOTA_MCU") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_MCU.kicad_sym") (options "") (descr ""))
 	(lib (name "CHOTA_PASSIFS") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_PASSIFS.kicad_sym") (options "") (descr ""))
 	(lib (name "CHOTA_RADIO") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_RADIO.kicad_sym") (options "") (descr ""))
+	(lib (name "CHOTA_MECA") (type "KiCad") (uri "${KIPRJMOD}/lib/lib_sym/CHOTA_MECA.kicad_sym") (options "") (descr ""))
 )

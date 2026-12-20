@@ -1,0 +1,28 @@
+ERC report (2026-12-20T23:24:05, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /ARCHITECTURE/
+
+***** Sheet /SCHEMA_PRINCIPAL/
+
+***** Sheet /HISTORIQUE/
+
+***** Sheet /SCHEMA_PRINCIPAL/PMS/
+
+***** Sheet /SCHEMA_PRINCIPAL/STM8S003F3/
+
+***** Sheet /SCHEMA_PRINCIPAL/RFM96/
+
+***** Sheet /SCHEMA_PRINCIPAL/POWER SEQUNCE/
+
+***** Sheet /SCHEMA_PRINCIPAL/BILAN D'ENERGIE/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

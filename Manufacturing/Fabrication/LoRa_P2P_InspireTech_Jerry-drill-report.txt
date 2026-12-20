@@ -1,0 +1,26 @@
+Drill report for LoRa_P2P_InspireTech_Jerry.kicad_pcb
+Created on 2026-12-20T23:24:37
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  L1 (Top)                  front
+    L2 :  L2 (Bottom)               back
+
+
+Drill file 'LoRa_P2P_InspireTech_Jerry-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (8 holes))
+    T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+    T3  0.950mm  0.0374"  (4 holes))
+    T4  1.000mm  0.0394"  (7 holes))
+
+    Total plated holes count 23
+
+
+Drill file 'LoRa_P2P_InspireTech_Jerry-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.200mm  0.1260"  (4 holes))
+
+    Total unplated holes count 4

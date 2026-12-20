@@ -49,7 +49,8 @@
         "plot_drawing_sheet": true,
         "show_hop_over": false,
         "use_background_color": false,
-        "variant_name": ""
+        "variant_name": "",
+        "variant_names": []
       },
       "type": "sch_export_plot_pdf"
     },
@@ -63,7 +64,8 @@
         "spice.save_all_currents": false,
         "spice.save_all_dissipations": false,
         "spice.save_all_events": false,
-        "spice.save_all_voltages": false
+        "spice.save_all_voltages": false,
+        "variant_names": []
       },
       "type": "sch_export_netlist"
     },
@@ -74,6 +76,7 @@
         "command": "C:/PROGRA~1/KiCad/10.0/bin/python.exe -c exec(open(__import__('os').environ['KIPRJMOD']+'/Templates/Board2Pdf/run_board2pdf.py',encoding='utf-8').read()) Fabrication ${JOBSET_OUTPUT_WORK_PATH}/${PROJECTNAME}_Fabrication_Rev${REVISION}.pdf",
         "description": "05 - Dossier de FABRICATION PDF unique (Board2Pdf) : fab. dessus/dessous, percage, points de test, cuivre L1/L2",
         "ignore_exit_code": false,
+        "output_filename": "",
         "record_output": false
       },
       "type": "special_execute"
@@ -85,6 +88,7 @@
         "command": "C:/PROGRA~1/KiCad/10.0/bin/python.exe -c exec(open(__import__('os').environ['KIPRJMOD']+'/Templates/Board2Pdf/run_board2pdf.py',encoding='utf-8').read()) Assembly ${JOBSET_OUTPUT_WORK_PATH}/${PROJECTNAME}_Assemblage_Rev${REVISION}.pdf",
         "description": "06 - Dossier d'ASSEMBLAGE PDF unique (Board2Pdf) : faces dessus et dessous",
         "ignore_exit_code": false,
+        "output_filename": "",
         "record_output": false
       },
       "type": "special_execute"
@@ -128,7 +132,8 @@
         "subtract_solder_mask_from_silk": true,
         "use_drill_origin": false,
         "use_protel_file_extension": true,
-        "use_x2_format": true
+        "use_x2_format": true,
+        "variant": ""
       },
       "type": "pcb_export_gerbers"
     },
@@ -259,6 +264,7 @@
         "use_pcb_center_origin": true,
         "user_origin.x": 0.0,
         "user_origin.y": 0.0,
+        "variant": "",
         "vrml_model_dir": "",
         "vrml_relative_paths": false
       },
@@ -312,6 +318,7 @@
         "rotation_z": 0.0,
         "side": "top",
         "use_board_stackup_colors": true,
+        "variant": "",
         "width": 2400,
         "zoom": 1.0
       },
@@ -365,6 +372,7 @@
         "rotation_z": 0.0,
         "side": "bottom",
         "use_board_stackup_colors": true,
+        "variant": "",
         "width": 2400,
         "zoom": 1.0
       },
@@ -418,6 +426,7 @@
         "rotation_z": 45.0,
         "side": "top",
         "use_board_stackup_colors": true,
+        "variant": "",
         "width": 2400,
         "zoom": 0.9
       },
@@ -440,7 +449,7 @@
         "4f15f56e-8f92-4fc9-a2a2-550fae82a5ed"
       ],
       "settings": {
-        "output_path": "${KIPRJMOD}/Documentation/Rev_${REVISION}"
+        "output_path": "C:\\Users\\belin\\Desktop\\RAPPORTS DE L' ECOLE\\Projet LoRa\\LoRa_P2P_InspireTech_Jerry\\Documentation\\"
       },
       "type": "folder"
     },

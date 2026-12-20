@@ -1,0 +1,131 @@
+** Drc report for LoRa_P2P_InspireTech_Jerry.kicad_pcb **
+** Created on 2026-12-20T23:24:06 **
+** Report includes: Errors, Warnings **
+
+** Found 28 DRC violations **
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.9300 mm, 70.0300 mm): Segment of U1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(171.7300 mm, 86.2300 mm): Segment of U1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(172.1300 mm, 70.0300 mm): Segment of U1 on F.Silkscreen
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(168.6050 mm, 65.1900 mm): Rectangle of J4 on F.Mask
+    @(171.0300 mm, 67.3750 mm): Track [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] on L1 (Top), length 2.1001 mm
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(132.1200 mm, 117.5300 mm): Pad A5 [Net-(J5-CC1)] of J5 on L1 (Top)
+    @(131.1000 mm, 117.5300 mm): Pad B9 [VBUS] of J5 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(134.1400 mm, 117.5300 mm): Pad A9 [VBUS] of J5 on L1 (Top)
+    @(133.1200 mm, 117.5300 mm): Pad B5 [Net-(J5-CC2)] of J5 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 90.1000 mm): Pad 1 [/SCHEMA_PRINCIPAL/STM8S003F3/LED_USER] of U2 on L1 (Top)
+    @(144.8450 mm, 90.7500 mm): Pad 2 [/SCHEMA_PRINCIPAL/STM8S003F3/UART1_TX] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 90.7500 mm): Pad 2 [/SCHEMA_PRINCIPAL/STM8S003F3/UART1_TX] of U2 on L1 (Top)
+    @(144.8450 mm, 91.4000 mm): Pad 3 [/SCHEMA_PRINCIPAL/STM8S003F3/UART1_RX] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 91.4000 mm): Pad 3 [/SCHEMA_PRINCIPAL/STM8S003F3/UART1_RX] of U2 on L1 (Top)
+    @(144.8450 mm, 92.0500 mm): Pad 4 [/SCHEMA_PRINCIPAL/STM8S003F3/NRST] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 92.0500 mm): Pad 4 [/SCHEMA_PRINCIPAL/STM8S003F3/NRST] of U2 on L1 (Top)
+    @(144.8450 mm, 92.7000 mm): Pad 5 [unconnected-(U2-PA1-Pad5)] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 92.7000 mm): Pad 5 [unconnected-(U2-PA1-Pad5)] of U2 on L1 (Top)
+    @(144.8450 mm, 93.3500 mm): Pad 6 [unconnected-(U2-PA2-Pad6)] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 93.3500 mm): Pad 6 [unconnected-(U2-PA2-Pad6)] of U2 on L1 (Top)
+    @(144.8450 mm, 94.0000 mm): Pad 7 [GND] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 94.0000 mm): Pad 7 [GND] of U2 on L1 (Top)
+    @(144.8450 mm, 94.6500 mm): Pad 8 [Net-(U2-VCAP)] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 94.6500 mm): Pad 8 [Net-(U2-VCAP)] of U2 on L1 (Top)
+    @(144.8450 mm, 95.3000 mm): Pad 9 [+3V3] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(144.8450 mm, 95.3000 mm): Pad 9 [+3V3] of U2 on L1 (Top)
+    @(144.8450 mm, 95.9500 mm): Pad 10 [/SCHEMA_PRINCIPAL/RFM96/RF_NSS] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 95.9500 mm): Pad 11 [/SCHEMA_PRINCIPAL/STM8S003F3/I2C_SDA] of U2 on L1 (Top)
+    @(150.5700 mm, 95.3000 mm): Pad 12 [/SCHEMA_PRINCIPAL/STM8S003F3/I2C_SCL] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 95.3000 mm): Pad 12 [/SCHEMA_PRINCIPAL/STM8S003F3/I2C_SCL] of U2 on L1 (Top)
+    @(150.5700 mm, 94.6500 mm): Pad 13 [/SCHEMA_PRINCIPAL/STM8S003F3/BIN_USER] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 94.6500 mm): Pad 13 [/SCHEMA_PRINCIPAL/STM8S003F3/BIN_USER] of U2 on L1 (Top)
+    @(150.5700 mm, 94.0000 mm): Pad 14 [/SCHEMA_PRINCIPAL/RFM96/RF_RESET] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 94.0000 mm): Pad 14 [/SCHEMA_PRINCIPAL/RFM96/RF_RESET] of U2 on L1 (Top)
+    @(150.5700 mm, 93.3500 mm): Pad 15 [/SCHEMA_PRINCIPAL/RFM96/RF_SCK] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 93.3500 mm): Pad 15 [/SCHEMA_PRINCIPAL/RFM96/RF_SCK] of U2 on L1 (Top)
+    @(150.5700 mm, 92.7000 mm): Pad 16 [/SCHEMA_PRINCIPAL/RFM96/RF_MOSI] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 92.7000 mm): Pad 16 [/SCHEMA_PRINCIPAL/RFM96/RF_MOSI] of U2 on L1 (Top)
+    @(150.5700 mm, 92.0500 mm): Pad 17 [/SCHEMA_PRINCIPAL/RFM96/RF_MISO] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 92.0500 mm): Pad 17 [/SCHEMA_PRINCIPAL/RFM96/RF_MISO] of U2 on L1 (Top)
+    @(150.5700 mm, 91.4000 mm): Pad 18 [/SCHEMA_PRINCIPAL/STM8S003F3/SWIM] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 91.4000 mm): Pad 18 [/SCHEMA_PRINCIPAL/STM8S003F3/SWIM] of U2 on L1 (Top)
+    @(150.5700 mm, 90.7500 mm): Pad 19 [unconnected-(U2-PD2-Pad19)] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(150.5700 mm, 90.7500 mm): Pad 19 [unconnected-(U2-PD2-Pad19)] of U2 on L1 (Top)
+    @(150.5700 mm, 90.1000 mm): Pad 20 [/SCHEMA_PRINCIPAL/RFM96/RF_DIO] of U2 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(168.6050 mm, 65.1900 mm): Rectangle of J4 on F.Mask
+    @(171.0300 mm, 67.3750 mm): Track [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] on L1 (Top), length 2.1001 mm
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(168.6050 mm, 65.1900 mm): Rectangle of J4 on F.Mask
+    @(169.5450 mm, 65.7250 mm): Pad 1 [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] of J4 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(168.6050 mm, 65.1900 mm): Rectangle of J4 on F.Mask
+    @(171.0300 mm, 67.3750 mm): Track [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] on L1 (Top), length 2.1001 mm
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(168.6050 mm, 65.1900 mm): Rectangle of J4 on F.Mask
+    @(169.5450 mm, 65.7250 mm): Pad 1 [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] of J4 on L1 (Top)
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+
+** End of Report **

@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "ab66e276-85f9-41b1-908b-605332d81084")
+	(uuid "cb139a90-466e-4488-97b4-3178b5478d9d")
 	(paper "A4")
 	(lib_symbols
 		(symbol "CHOTA_ALIM:AO3401A"
@@ -345,6 +345,233 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_ALIM:AP2112K-3.3"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AP2112K-3.3"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "CHOTA_ALIM:SOT-23-5"
+				(at 0 8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "LDO 3,3 V 600 mA, chute 250 mV : choix conseillé"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF182"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "AP2112K-3.3TRG1"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "0.672"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AP2112K-3.3_0_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AP2112K-3.3_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -940,6 +1167,194 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "CHOTA_PASSIFS:C_1uF_0805"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1uF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF336"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "CL21B105KBFNNNE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "0.840"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_1uF_0805_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1uF_0805_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "CHOTA_PASSIFS:R_1k2_1206"
 			(pin_numbers
 				(hide yes)
@@ -1103,6 +1518,383 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:Jumper_3_Open"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_3_Open"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 3-pole, both open"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
+				(at 0 -17.78 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
+				(at -1.27 -20.32 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*3Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_3_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_3_Open_0_1"
+				(arc
+					(start -2.032 1.016)
+					(mid -1.143 1.3235)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.508) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.143 1.3235)
+					(end 2.032 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_3_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1367,6 +2159,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VBUS"
 			(power global)
 			(pin_numbers
@@ -1508,50 +2415,78 @@
 		)
 	)
 	(junction
-		(at 120.65 62.23)
+		(at 77.47 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2204b61d-2f25-44ff-bc43-0460fae6fa6a")
 	)
 	(junction
-		(at 171.45 62.23)
+		(at 191.77 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43fbe8eb-c3c2-46ca-816a-e77322a202b9")
+	)
+	(junction
+		(at 128.27 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76a94437-a6ac-476f-94b8-b281d0c7c837")
 	)
 	(junction
-		(at 139.7 69.85)
+		(at 229.87 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91c5214d-5282-45e9-93b3-2ba7417dfdee")
+	)
+	(junction
+		(at 96.52 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d8f6b8d-50dc-4d08-be0a-3e62d9310b91")
 	)
 	(junction
-		(at 184.15 62.23)
+		(at 140.97 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a36ad727-6f12-4b70-a9dc-af6ae1fe9f0d")
 	)
 	(junction
-		(at 101.6 62.23)
+		(at 250.19 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aee36bad-4fe7-48ce-a7d8-0d4db17f2874")
+	)
+	(junction
+		(at 58.42 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bae1fab2-c156-46cd-adb3-1fca607cfc96")
 	)
 	(junction
-		(at 93.98 62.23)
+		(at 182.88 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c8a325d6-d40e-4cff-8925-5f5a5373b794")
+		(uuid "c5214ef5-391d-4c8b-86ca-cb4aa4c5d908")
 	)
 	(junction
-		(at 139.7 80.01)
+		(at 96.52 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d8ad52bd-ba91-40c1-ad31-89793b09c6e9")
 	)
 	(wire
 		(pts
-			(xy 171.45 62.23) (xy 171.45 64.77)
+			(xy 182.88 57.15) (xy 191.77 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "032c34cc-26e9-46be-844e-c403c5fe0908")
+	)
+	(wire
+		(pts
+			(xy 128.27 44.45) (xy 128.27 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1561,7 +2496,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 72.39) (xy 171.45 82.55)
+			(xy 128.27 54.61) (xy 128.27 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1571,17 +2506,17 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 62.23) (xy 93.98 62.23)
+			(xy 210.82 67.31) (xy 210.82 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0ffe5701-2df6-4a88-ac27-f17d6d02d0b5")
+		(uuid "15258571-3fdf-456f-b565-e1a4da244fcc")
 	)
 	(wire
 		(pts
-			(xy 139.7 77.47) (xy 139.7 80.01)
+			(xy 96.52 59.69) (xy 96.52 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1591,7 +2526,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 80.01) (xy 139.7 83.82)
+			(xy 96.52 62.23) (xy 96.52 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1601,7 +2536,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 62.23) (xy 184.15 64.77)
+			(xy 140.97 44.45) (xy 140.97 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1611,7 +2546,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 62.23) (xy 120.65 66.04)
+			(xy 77.47 44.45) (xy 77.47 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1621,7 +2556,17 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 57.15) (xy 93.98 62.23)
+			(xy 229.87 57.15) (xy 229.87 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f3a54cc-b9f5-4577-baf2-7403150ad79f")
+	)
+	(wire
+		(pts
+			(xy 50.8 39.37) (xy 50.8 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1631,7 +2576,37 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 73.66) (xy 120.65 82.55)
+			(xy 218.44 57.15) (xy 229.87 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "484162ad-e9c7-488c-aeef-609045ae7cb0")
+	)
+	(wire
+		(pts
+			(xy 201.93 83.82) (xy 207.01 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5af754-2fbd-4089-b499-842890de1112")
+	)
+	(wire
+		(pts
+			(xy 250.19 67.31) (xy 250.19 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "559d4e07-a94a-4eb4-bb35-08e5a9e66893")
+	)
+	(wire
+		(pts
+			(xy 77.47 55.88) (xy 77.47 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1641,7 +2616,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 62.23) (xy 153.67 62.23)
+			(xy 101.6 44.45) (xy 110.49 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1651,17 +2626,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 62.23) (xy 101.6 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e665996-3e9f-49ac-a5b7-0067170929e9")
-	)
-	(wire
-		(pts
-			(xy 171.45 62.23) (xy 184.15 62.23)
+			(xy 128.27 44.45) (xy 140.97 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1671,7 +2636,47 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 80.01) (xy 147.32 80.01)
+			(xy 182.88 39.37) (xy 182.88 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78a6c797-709f-416f-b3ef-9acfe33ad785")
+	)
+	(wire
+		(pts
+			(xy 182.88 57.15) (xy 182.88 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fb852bc-1819-42df-9c42-a36a1de3fa2b")
+	)
+	(wire
+		(pts
+			(xy 203.2 59.69) (xy 196.85 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91a15c0a-736b-4ad4-a1f5-c8db5ba5eaeb")
+	)
+	(wire
+		(pts
+			(xy 191.77 57.15) (xy 203.2 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91c98c57-2493-40ad-8a06-3abd54049dbb")
+	)
+	(wire
+		(pts
+			(xy 96.52 62.23) (xy 104.14 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1681,7 +2686,27 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 62.23) (xy 134.62 62.23)
+			(xy 191.77 57.15) (xy 191.77 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4d22a12-6bd9-4510-a4e7-087cf078779b")
+	)
+	(wire
+		(pts
+			(xy 196.85 59.69) (xy 196.85 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a619adba-2589-455f-8da6-d7c24024a4cc")
+	)
+	(wire
+		(pts
+			(xy 77.47 44.45) (xy 91.44 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1691,7 +2716,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 62.23) (xy 101.6 62.23)
+			(xy 50.8 44.45) (xy 58.42 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1701,7 +2726,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 76.2) (xy 101.6 82.55)
+			(xy 58.42 58.42) (xy 58.42 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1711,7 +2736,27 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 53.34) (xy 184.15 62.23)
+			(xy 229.87 67.31) (xy 229.87 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c56f4bd8-97c0-41ed-807f-388ded2c6391")
+	)
+	(wire
+		(pts
+			(xy 250.19 57.15) (xy 250.19 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5ae7e97-6027-4fbb-a021-aa714fe49bf6")
+	)
+	(wire
+		(pts
+			(xy 140.97 35.56) (xy 140.97 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1721,7 +2766,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 77.47) (xy 147.32 80.01)
+			(xy 104.14 59.69) (xy 104.14 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1731,7 +2776,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 62.23) (xy 120.65 62.23)
+			(xy 58.42 44.45) (xy 77.47 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1741,7 +2786,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 72.39) (xy 184.15 82.55)
+			(xy 140.97 54.61) (xy 140.97 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1751,7 +2796,17 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 62.23) (xy 171.45 62.23)
+			(xy 58.42 36.83) (xy 58.42 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce9ad368-3c12-4423-95ac-564dacaf4c81")
+	)
+	(wire
+		(pts
+			(xy 118.11 44.45) (xy 128.27 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1761,7 +2816,17 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 69.85) (xy 147.32 69.85)
+			(xy 182.88 67.31) (xy 182.88 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9e20ee-429a-4b76-9c46-f3b1b0aa2f06")
+	)
+	(wire
+		(pts
+			(xy 96.52 52.07) (xy 104.14 52.07)
 		)
 		(stroke
 			(width 0)
@@ -1769,9 +2834,52 @@
 		)
 		(uuid "e0aa3159-737b-4111-849c-073be687f0d9")
 	)
+	(wire
+		(pts
+			(xy 229.87 57.15) (xy 250.19 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e550c9b8-b14d-4ef1-b935-2ab94e0bcd33")
+	)
+	(wire
+		(pts
+			(xy 191.77 45.72) (xy 191.77 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5606347-5b0c-4e5a-a915-72712132f332")
+	)
+	(wire
+		(pts
+			(xy 250.19 39.37) (xy 250.19 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f95131ec-10bd-4235-a91c-9f55824b59b9")
+	)
+	(hierarchical_label "Ctrl_EN"
+		(shape input)
+		(at 207.01 83.82 0)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.27 1.27)
+				(color 42 29 255 1)
+			)
+			(justify left)
+		)
+		(uuid "4dceb79d-e6c1-47a1-bb66-3d24bc711756")
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 101.6 82.55 0)
+		(at 58.42 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1782,7 +2890,7 @@
 		(fields_autoplaced yes)
 		(uuid "017e10f8-68a9-4628-9183-1894ebcd88da")
 		(property "Reference" "#PWR05"
-			(at 101.6 88.9 0)
+			(at 58.42 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1793,7 +2901,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 87.63 0)
+			(at 58.42 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1803,7 +2911,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 82.55 0)
+			(at 58.42 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1814,7 +2922,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 82.55 0)
+			(at 58.42 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1825,7 +2933,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 82.55 0)
+			(at 58.42 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1849,7 +2957,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 139.7 83.82 0)
+		(at 96.52 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1860,7 +2968,7 @@
 		(fields_autoplaced yes)
 		(uuid "03486d67-ea8b-4d20-ae31-091ed5ba66c9")
 		(property "Reference" "#PWR02"
-			(at 139.7 90.17 0)
+			(at 96.52 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1871,7 +2979,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 88.9 0)
+			(at 96.52 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1881,7 +2989,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 83.82 0)
+			(at 96.52 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1892,7 +3000,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 83.82 0)
+			(at 96.52 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1903,7 +3011,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 83.82 0)
+			(at 96.52 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1926,8 +3034,164 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 250.19 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ccb8bff-f74c-4a6f-b432-ffee62d84867")
+		(property "Reference" "#PWR013"
+			(at 250.19 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 250.19 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 250.19 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05ed3c30-ab66-4686-8c58-0ee4d7ecd6e6")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 182.88 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0dd5d7e7-d319-4f5a-b665-0ad960334c1b")
+		(property "Reference" "#PWR09"
+			(at 182.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69924820-7409-41d5-ae61-a1c813175543")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CHOTA_ALIM:AO3401A")
-		(at 139.7 64.77 90)
+		(at 96.52 46.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1937,8 +3201,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14d64cae-c9f5-460e-aa44-67d33c4c87e7")
-		(property "Reference" "Q?"
-			(at 139.7 55.88 90)
+		(property "Reference" "Q1"
+			(at 96.52 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1948,7 +3212,7 @@
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 139.7 58.42 90)
+			(at 96.52 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1958,7 +3222,7 @@
 			)
 		)
 		(property "Footprint" "CHOTA_ALIM:SOT-23"
-			(at 141.605 59.69 0)
+			(at 98.425 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1971,7 +3235,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
-			(at 143.51 59.69 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1983,7 +3247,7 @@
 			)
 		)
 		(property "Description" "MOSFET P anti-inversion, chute quasi nulle (variante de SS14)"
-			(at 139.7 64.77 0)
+			(at 96.52 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1994,7 +3258,7 @@
 			)
 		)
 		(property "Référence_InspireTech" "REF461"
-			(at 143.51 59.69 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2006,7 +3270,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "AO3401A"
-			(at 143.51 59.69 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2018,7 +3282,7 @@
 			)
 		)
 		(property "Prix_TTC" "1.008"
-			(at 143.51 59.69 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2041,15 +3305,15 @@
 		(instances
 			(project "LoRa_P2P_InspireTech_Jerry"
 				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
-					(reference "Q?")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CHOTA_PASSIFS:C_100nF_0805")
-		(at 184.15 68.58 0)
+		(lib_id "power:+3V3")
+		(at 250.19 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2058,31 +3322,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3b2d9e2e-1eb1-42ff-8b33-221d9606e1f5")
-		(property "Reference" "C104"
-			(at 187.96 67.3099 0)
+		(uuid "1b730e6c-4a17-4104-8883-5acfe801933e")
+		(property "Reference" "#PWR012"
+			(at 250.19 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 187.96 69.8499 0)
+		(property "Value" "+3V3"
+			(at 250.19 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
-			(at 185.1152 72.39 0)
+		(property "Footprint" ""
+			(at 250.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2093,7 +3356,163 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 68.58 0)
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "886d3f79-97d1-411f-a8c4-112db6846658")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 58.42 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34638965-c779-4253-9fb3-01b18aa5dc99")
+		(property "Reference" "#FLG04"
+			(at 58.42 34.925 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 58.42 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 58.42 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36e0a756-6338-459c-8770-b5bc5bf19c31")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:C_100nF_0805")
+		(at 140.97 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b2d9e2e-1eb1-42ff-8b33-221d9606e1f5")
+		(property "Reference" "C104"
+			(at 144.78 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 144.78 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+			(at 141.9352 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2104,7 +3523,7 @@
 			)
 		)
 		(property "Description" "100 nF 0805 X7R 50 V : découplage VDD, radio"
-			(at 184.15 68.58 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2115,7 +3534,7 @@
 			)
 		)
 		(property "Référence_InspireTech" "REF449"
-			(at 184.15 68.58 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2126,7 +3545,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "FCC0805B104K500DT"
-			(at 184.15 68.58 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2137,7 +3556,7 @@
 			)
 		)
 		(property "Prix_TTC" "0.840"
-			(at 184.15 68.58 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2163,8 +3582,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 184.15 53.34 0)
+		(lib_id "power:PWR_FLAG")
+		(at 191.77 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2172,10 +3591,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52cfba3e-d887-45e1-959b-b0ce73532263")
-		(property "Reference" "#PWR06"
-			(at 184.15 57.15 0)
+		(uuid "4d47729d-3f23-4a4d-9fda-aebf0601cce9")
+		(property "Reference" "#FLG03"
+			(at 191.77 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2185,8 +3603,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 184.15 48.26 0)
+		(property "Value" "PWR_FLAG"
+			(at 191.77 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2196,7 +3614,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 53.34 0)
+			(at 191.77 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2207,7 +3625,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 53.34 0)
+			(at 191.77 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 191.77 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6b76055-4654-4f18-ac44-0eee1c53d9cd")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 140.97 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52cfba3e-d887-45e1-959b-b0ce73532263")
+		(property "Reference" "#PWR06"
+			(at 140.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 140.97 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2218,7 +3714,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 184.15 53.34 0)
+			(at 140.97 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2241,8 +3737,130 @@
 		)
 	)
 	(symbol
+		(lib_id "CHOTA_ALIM:AP2112K-3.3")
+		(at 210.82 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59b259ac-ec32-47c0-a0c6-e56ec919a223")
+		(property "Reference" "U401"
+			(at 210.82 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP2112K-3.3"
+			(at 210.82 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CHOTA_ALIM:SOT-23-5"
+			(at 210.82 51.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+			(at 210.82 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO 3,3 V 600 mA, chute 250 mV : choix conseillé"
+			(at 210.82 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF182"
+			(at 210.82 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "AP2112K-3.3TRG1"
+			(at 210.82 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.672"
+			(at 210.82 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "709ee003-6b4a-4c86-8030-40b503a053dc")
+		)
+		(pin "2"
+			(uuid "2dbd3123-cb06-449e-b479-399366bd8166")
+		)
+		(pin "4"
+			(uuid "38a64c39-b751-4947-be5e-d7e00ca15456")
+		)
+		(pin "5"
+			(uuid "03a3d294-b2e8-4103-a6c1-2c6e2783054a")
+		)
+		(pin "3"
+			(uuid "e9e7f510-e634-4dbd-8099-966f5dad630b")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "U401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 184.15 82.55 0)
+		(at 140.97 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2253,7 +3871,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c0b822e-12ae-4fa4-8d85-8920bf2f7c07")
 		(property "Reference" "#PWR04"
-			(at 184.15 88.9 0)
+			(at 140.97 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2264,7 +3882,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 184.15 87.63 0)
+			(at 140.97 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2274,7 +3892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 82.55 0)
+			(at 140.97 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,7 +3903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 82.55 0)
+			(at 140.97 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2296,7 +3914,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 82.55 0)
+			(at 140.97 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2320,7 +3938,7 @@
 	)
 	(symbol
 		(lib_id "CHOTA_PASSIFS:C_100nF_0805")
-		(at 171.45 68.58 0)
+		(at 128.27 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2331,7 +3949,7 @@
 		(fields_autoplaced yes)
 		(uuid "938d8d27-c6a4-44bc-acd9-dc90460706d3")
 		(property "Reference" "C103"
-			(at 175.26 67.3099 0)
+			(at 132.08 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2342,7 +3960,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 175.26 69.8499 0)
+			(at 132.08 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2353,7 +3971,7 @@
 			)
 		)
 		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
-			(at 172.4152 72.39 0)
+			(at 129.2352 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2364,7 +3982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 68.58 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2375,7 +3993,7 @@
 			)
 		)
 		(property "Description" "100 nF 0805 X7R 50 V : découplage VDD, radio"
-			(at 171.45 68.58 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2386,7 +4004,7 @@
 			)
 		)
 		(property "Référence_InspireTech" "REF449"
-			(at 171.45 68.58 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2397,7 +4015,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "FCC0805B104K500DT"
-			(at 171.45 68.58 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2408,7 +4026,7 @@
 			)
 		)
 		(property "Prix_TTC" "0.840"
-			(at 171.45 68.58 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2435,7 +4053,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 171.45 82.55 0)
+		(at 229.87 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2444,9 +4062,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a5667e1a-ef6f-45a5-8a25-d9ff3b7dd218")
-		(property "Reference" "#PWR03"
-			(at 171.45 88.9 0)
+		(uuid "a331c244-b630-4730-bde6-1d820c2fd650")
+		(property "Reference" "#PWR011"
+			(at 229.87 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2457,7 +4075,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.45 87.63 0)
+			(at 229.87 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2467,7 +4085,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 82.55 0)
+			(at 229.87 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2478,7 +4096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 82.55 0)
+			(at 229.87 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2489,7 +4107,85 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 171.45 82.55 0)
+			(at 229.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f1f6a9d-4aca-4b57-99ef-eb1302057c00")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 128.27 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a5667e1a-ef6f-45a5-8a25-d9ff3b7dd218")
+		(property "Reference" "#PWR03"
+			(at 128.27 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2513,7 +4209,7 @@
 	)
 	(symbol
 		(lib_id "CHOTA_PASSIFS:C_100nF_0805")
-		(at 147.32 73.66 0)
+		(at 104.14 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2524,7 +4220,7 @@
 		(fields_autoplaced yes)
 		(uuid "bcfb4043-bba1-45a5-819c-cce2dce2f6e5")
 		(property "Reference" "C102"
-			(at 151.13 72.3899 0)
+			(at 107.95 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2535,7 +4231,7 @@
 			)
 		)
 		(property "Value" "DNM"
-			(at 151.13 74.9299 0)
+			(at 107.95 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2546,7 +4242,7 @@
 			)
 		)
 		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
-			(at 148.2852 77.47 0)
+			(at 105.1052 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2557,7 +4253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 73.66 0)
+			(at 104.14 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2568,7 +4264,7 @@
 			)
 		)
 		(property "Description" "100 nF 0805 X7R 50 V : découplage VDD, radio"
-			(at 147.32 73.66 0)
+			(at 104.14 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2579,7 +4275,7 @@
 			)
 		)
 		(property "Référence_InspireTech" "REF449"
-			(at 147.32 73.66 0)
+			(at 104.14 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2590,7 +4286,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "FCC0805B104K500DT"
-			(at 147.32 73.66 0)
+			(at 104.14 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2601,7 +4297,7 @@
 			)
 		)
 		(property "Prix_TTC" "0.840"
-			(at 147.32 73.66 0)
+			(at 104.14 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2628,7 +4324,7 @@
 	)
 	(symbol
 		(lib_id "CHOTA_PASSIFS:C_100nF_0805")
-		(at 120.65 69.85 0)
+		(at 77.47 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2639,7 +4335,7 @@
 		(fields_autoplaced yes)
 		(uuid "c81d53a1-08e6-490a-b6c6-37efa5985ab9")
 		(property "Reference" "C101"
-			(at 124.46 68.5799 0)
+			(at 81.28 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2650,7 +4346,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 124.46 71.1199 0)
+			(at 81.28 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2661,7 +4357,7 @@
 			)
 		)
 		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
-			(at 121.6152 73.66 0)
+			(at 78.4352 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2672,7 +4368,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 69.85 0)
+			(at 77.47 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2683,7 +4379,7 @@
 			)
 		)
 		(property "Description" "100 nF 0805 X7R 50 V : découplage VDD, radio"
-			(at 120.65 69.85 0)
+			(at 77.47 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2694,7 +4390,7 @@
 			)
 		)
 		(property "Référence_InspireTech" "REF449"
-			(at 120.65 69.85 0)
+			(at 77.47 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2705,7 +4401,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "FCC0805B104K500DT"
-			(at 120.65 69.85 0)
+			(at 77.47 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2716,7 +4412,7 @@
 			)
 		)
 		(property "Prix_TTC" "0.840"
-			(at 120.65 69.85 0)
+			(at 77.47 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2742,8 +4438,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 120.65 82.55 0)
+		(lib_id "power:+5V")
+		(at 182.88 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2752,9 +4448,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d94a884d-55ed-4762-a697-9d6dc481e6f3")
-		(property "Reference" "#PWR01"
-			(at 120.65 88.9 0)
+		(uuid "cea50b9a-1182-4057-965d-0e662e0034e8")
+		(property "Reference" "#PWR08"
+			(at 182.88 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2764,8 +4460,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 120.65 87.63 0)
+		(property "Value" "+5V"
+			(at 182.88 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2775,7 +4471,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 82.55 0)
+			(at 182.88 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2786,7 +4482,200 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 82.55 0)
+			(at 182.88 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 182.88 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef547297-df2b-4391-a9cd-35e2e9113ed1")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:C_1uF_0805")
+		(at 250.19 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d372e30e-b4f1-4e93-9d0d-a9525aeb09f9")
+		(property "Reference" "C403"
+			(at 254 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 254 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+			(at 251.1552 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO"
+			(at 250.19 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF336"
+			(at 250.19 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B105KBFNNNE"
+			(at 250.19 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.840"
+			(at 250.19 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a14db40f-c0c9-4393-ad1d-2eb444b976fa")
+		)
+		(pin "2"
+			(uuid "28921e50-bd14-464d-b875-09eaa98defa4")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "C403")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 77.47 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d94a884d-55ed-4762-a697-9d6dc481e6f3")
+		(property "Reference" "#PWR01"
+			(at 77.47 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 77.47 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2797,7 +4686,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 82.55 0)
+			(at 77.47 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2821,7 +4710,7 @@
 	)
 	(symbol
 		(lib_id "CHOTA_ALIM:TVS_SMBJ5.0A")
-		(at 101.6 72.39 270)
+		(at 58.42 54.61 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2832,7 +4721,7 @@
 		(fields_autoplaced yes)
 		(uuid "dcedfa11-8d1c-469c-98c8-732ecd6b533c")
 		(property "Reference" "D101"
-			(at 104.14 71.1199 90)
+			(at 60.96 53.3399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2843,7 +4732,7 @@
 			)
 		)
 		(property "Value" "SMBJ5.0A"
-			(at 104.14 73.6599 90)
+			(at 60.96 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2854,7 +4743,7 @@
 			)
 		)
 		(property "Footprint" "CHOTA_ALIM:D_SMB"
-			(at 101.6 72.39 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2865,7 +4754,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 72.39 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2876,7 +4765,7 @@
 			)
 		)
 		(property "Description" "Diode TVS 5 V unidirectionnelle SMB sur VBUS, au plus près du connecteur"
-			(at 101.6 72.39 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2887,7 +4776,7 @@
 			)
 		)
 		(property "Référence_InspireTech" "REF412"
-			(at 101.6 72.39 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2898,7 +4787,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SMBJ5.0A"
-			(at 101.6 72.39 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2909,7 +4798,7 @@
 			)
 		)
 		(property "Prix_TTC" "0.840"
-			(at 101.6 72.39 0)
+			(at 58.42 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2936,7 +4825,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 93.98 57.15 0)
+		(at 50.8 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2947,7 +4836,7 @@
 		(fields_autoplaced yes)
 		(uuid "df87efd2-74bd-4ff6-9b92-57ec50c50fc5")
 		(property "Reference" "#PWR07"
-			(at 93.98 60.96 0)
+			(at 50.8 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2958,7 +4847,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 93.98 52.07 0)
+			(at 50.8 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2968,7 +4857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 57.15 0)
+			(at 50.8 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2979,7 +4868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 57.15 0)
+			(at 50.8 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2990,7 +4879,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 93.98 57.15 0)
+			(at 50.8 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3013,8 +4902,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 210.82 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e299515c-8472-4ea6-80c0-cac53b3f1b4a")
+		(property "Reference" "#PWR010"
+			(at 210.82 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 210.82 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 210.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee5dc97c-3382-40e2-ae44-dc36cf934b27")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CHOTA_ALIM:PTC_1206L050YR")
-		(at 157.48 62.23 270)
+		(at 114.3 44.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3025,7 +4992,7 @@
 		(fields_autoplaced yes)
 		(uuid "ea8f10ef-181a-48a1-9c88-cd080636cdeb")
 		(property "Reference" "F101"
-			(at 157.48 55.88 90)
+			(at 114.3 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3035,7 +5002,7 @@
 			)
 		)
 		(property "Value" "PTC 0.5A"
-			(at 157.48 58.42 90)
+			(at 114.3 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3045,7 +5012,7 @@
 			)
 		)
 		(property "Footprint" "CHOTA_ALIM:Fuse_1206_3216Metric"
-			(at 152.4 63.5 0)
+			(at 109.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3057,7 +5024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 62.23 0)
+			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3068,7 +5035,7 @@
 			)
 		)
 		(property "Description" "Fusible réarmable 1206, maintien 500 mA"
-			(at 157.48 62.23 0)
+			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3079,7 +5046,7 @@
 			)
 		)
 		(property "Référence_InspireTech" "REF440"
-			(at 157.48 62.23 0)
+			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3090,7 +5057,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "1206L050YR"
-			(at 157.48 62.23 0)
+			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3101,7 +5068,7 @@
 			)
 		)
 		(property "Prix_TTC" "0.756"
-			(at 157.48 62.23 0)
+			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3127,8 +5094,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CHOTA_PASSIFS:R_1k2_1206")
-		(at 139.7 73.66 0)
+		(lib_id "CHOTA_PASSIFS:C_1uF_0805")
+		(at 229.87 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3137,9 +5104,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fde1c387-c43a-40cb-b647-b4a1f826b06c")
-		(property "Reference" "R101"
-			(at 142.24 72.3899 0)
+		(uuid "ef04d4cd-4dea-4f1b-9b9a-f34463c7fa45")
+		(property "Reference" "C402"
+			(at 233.68 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3149,8 +5116,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
-			(at 142.24 74.9299 0)
+		(property "Value" "1uF"
+			(at 233.68 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3160,8 +5127,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CHOTA_PASSIFS:R_1206_3216Metric"
-			(at 137.922 73.66 90)
+		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+			(at 230.8352 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3172,7 +5139,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 73.66 0)
+			(at 229.87 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3182,8 +5149,8 @@
 				)
 			)
 		)
-		(property "Description" "1,2 kΩ 1206 : résistance des LED"
-			(at 139.7 73.66 0)
+		(property "Description" "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO"
+			(at 229.87 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3193,8 +5160,8 @@
 				)
 			)
 		)
-		(property "Référence_InspireTech" "REF089"
-			(at 139.7 73.66 0)
+		(property "Référence_InspireTech" "REF336"
+			(at 229.87 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3204,8 +5171,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "FRC1206J122 TS"
-			(at 139.7 73.66 0)
+		(property "Manufacturer_Part_Number" "CL21B105KBFNNNE"
+			(at 229.87 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3216,7 +5183,342 @@
 			)
 		)
 		(property "Prix_TTC" "0.840"
-			(at 139.7 73.66 0)
+			(at 229.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "84b1be71-e953-4ed1-95ea-d4d6eb80aa7a")
+		)
+		(pin "1"
+			(uuid "cda2bd3e-d5c2-4970-bdb8-a1d3167c20ca")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "C402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_3_Open")
+		(at 196.85 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8c44ddd-1aad-4961-896e-f791e976c1f5")
+		(property "Reference" "JP1"
+			(at 196.85 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_3_Open"
+			(at 196.85 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm"
+			(at 196.85 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 3-pole, both open"
+			(at 196.85 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
+			(at 196.85 66.04 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
+			(at 198.12 63.5 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86c9b15d-e002-4f3b-afa9-04d50e1e56c0")
+		)
+		(pin "3"
+			(uuid "19088997-d78a-4ea6-86f7-f2a74c57d751")
+		)
+		(pin "2"
+			(uuid "e7d5533c-33aa-4168-ad01-2eb7a7134179")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:C_1uF_0805")
+		(at 182.88 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc7174a0-a0ec-42db-95b6-854a9f18efcf")
+		(property "Reference" "C401"
+			(at 186.69 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 186.69 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+			(at 183.8452 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO"
+			(at 182.88 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF336"
+			(at 182.88 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B105KBFNNNE"
+			(at 182.88 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.840"
+			(at 182.88 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec013949-1cbf-43ea-b3e7-3a794819bda2")
+		)
+		(pin "2"
+			(uuid "608728cd-bdae-44e6-bbad-1fd36b1871af")
+		)
+		(instances
+			(project "LoRa_P2P_InspireTech_Jerry"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba/39729901-66f2-44a4-8b18-0733ad3d0859"
+					(reference "C401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:R_1k2_1206")
+		(at 96.52 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fde1c387-c43a-40cb-b647-b4a1f826b06c")
+		(property "Reference" "R101"
+			(at 99.06 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0"
+			(at 99.06 57.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:R_1206_3216Metric"
+			(at 94.742 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1,2 kΩ 1206 : résistance des LED"
+			(at 96.52 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF089"
+			(at 96.52 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "FRC1206J122 TS"
+			(at 96.52 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.840"
+			(at 96.52 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
